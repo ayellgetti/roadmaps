@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance channel roadmap</title>
+<meta name="claude:search" content="A launch plan and roadmap for a new finance and investing channel on YouTube and Instagram, launching on 1 January 2027. It has a countdown to launch, brand decisions, how the brand links to the website, the first video outline, course promotion, the first 30 shorts and 8 long videos, a month-by-month timeline, seven phases, and a searchable list of 610 dated topics running to December 2031. Topics can be ticked off. Also called a content calendar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* layout: single readable column, phase cards in a 2-col grid, tables scroll inside their own box */
+:root{--bg:#f4f6f5;--card:#fff;--ink:#17222b;--mute:#58656f;--line:#d9e0e3;--accent:#0b6e6e;--gate:#b4440f;--tint:#e3f1f0;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Source Sans 3","Segoe UI",system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10181d;--card:#18232a;--ink:#e8eef0;--mute:#9db0b8;--line:#2b3b44;--accent:#4cc2bd;--gate:#f0935f;--tint:#17343a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10181d;--card:#18232a;--ink:#e8eef0;--mute:#9db0b8;--line:#2b3b44;--accent:#4cc2bd;--gate:#f0935f;--tint:#17343a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1040px;margin:0 auto;padding:40px 20px 72px}
+header{display:grid;gap:14px;margin-bottom:28px}
+.kicker{font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.04em}
+h1{font-size:clamp(30px,5vw,48px);font-weight:800}
+.lead{max-width:65ch;color:var(--mute);margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font:800 26px var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mute)}
+</style>
+<div class="wrap">
+<header>
+  <div class="kicker">LAUNCH FRIDAY 1 JANUARY 2027</div>
+  <h1>12-month roadmap for a finance and investing channel</h1>
+  <p class="lead">A brand-new channel on YouTube and Instagram. Post a short and a Reel every third day, as in your content list, plus a recap video on Fridays, on both platforms. Four phases, each ending in a gate you pass before moving on.</p>
+  <div class="nav"><a href="#launch">Launch plan</a><a href="#decisions">Brand decisions</a><a href="#calendar">First 30 shorts</a><a href="#timeline">Timeline</a><a href="#phases">Phase checklists</a><a href="#library">Content list</a><a href="#schedule">Schedule</a></div>
+  <div class="stats">
+    <div class="stat"><b id="dl">16</b><span>days to launch on 1 Jan 2027</span></div>
+    <div class="stat"><b>610</b><span>topics in your content list</span></div>
+    <div class="stat"><b>5</b><span>years of topics, to Dec 2031</span></div>
+    <div class="stat"><b>~174</b><span>posts per platform in year one</span></div>
+    <div class="stat"><b>~52</b><span>long videos in year one</span></div>
+    <div class="stat"><b>~13 h</b><span>work per week</span></div>
+    <div class="stat"><b>Month 9</b><span>target for Partner Program application</span></div>
+  </div>
+</header>
+
+<style>
+section{margin-top:44px}
+h2{font-size:26px;font-weight:800;margin-bottom:6px}
+.sub{color:var(--mute);margin:0 0 18px;max-width:65ch}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px}
+.phase{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;gap:12px;align-content:start;min-width:0}
+.phase .tag{font-size:13px;font-weight:600;color:var(--accent);background:var(--tint);border-radius:99px;padding:3px 10px;justify-self:start}
+.phase h3{font-size:21px}
+.phase p{margin:0;color:var(--mute)}
+.phase ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.phase li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.phase li input{margin-top:5px;width:17px;height:17px;accent-color:var(--accent)}
+.phase li label{cursor:pointer}
+.phase li input:checked + label{color:var(--mute);text-decoration:line-through}
+.gate{border-left:4px solid var(--gate);padding:8px 12px;background:var(--bg);border-radius:0 8px 8px 0;font-size:15px}
+.gate b{color:var(--gate)}
+.progress{height:6px;background:var(--line);border-radius:9px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+</style>
+
+<style>
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.nav a{font:600 14px var(--body);color:var(--accent);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px}
+.nav a:hover{border-color:var(--accent)}
+.nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.launch-h{border-top:3px solid var(--accent);padding-top:26px}
+.badge{display:inline-block;font:600 13px var(--body);background:var(--gate);color:#fff;border-radius:99px;padding:3px 12px;margin-bottom:10px}
+.h3s{font-size:20px;font-weight:800;margin:30px 0 8px}
+.cl{cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+.cl input,.chk input{margin-top:5px;width:17px;height:17px;accent-color:var(--accent);flex:none}
+input.lc:checked + label,.cl:has(input:checked){color:var(--mute)}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.chk li{display:flex;gap:10px;align-items:flex-start}
+.chk input:checked + label{color:var(--mute);text-decoration:line-through}
+.tbl td.wide{min-width:240px}
+code,pre{font:14px/1.5 ui-monospace,Consolas,monospace}
+pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-x:auto;margin:8px 0}
+.note{background:var(--tint);border-radius:10px;padding:12px 16px;font-size:15px;margin:14px 0}
+.cal td:first-child{width:3.2em}
+</style>
+<section id="launch" class="launch-h">
+  <span class="badge">Phase 1: days 1 to 90, 1 Jan to 31 Mar 2027</span>
+  <h2>Launch plan: ready by Friday 1 January 2027</h2>
+  <p class="sub">Today is Wednesday 16 December 2026, so you have 16 days. Decide the brand in the first 5 days, produce content in the next 10, and launch on the first day of the year.</p>
+
+  <h3 class="h3s">Countdown to launch</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Date</th><th>Task</th></tr></thead>
+    <tbody><tr><td>Wed 16 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd0"> Shortlist 3 names. Check each for a free YouTube handle, a free Instagram handle, the domain and a trademark clash.</label></td></tr><tr><td>Thu 17 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd1"> Decide the name.</label></td></tr><tr><td>Fri 18 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd2"> Decide the domain and the tagline.</label></td></tr><tr><td>Sat 19 to Mon 21 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd3"> Logo: write the brief, review 3 concepts, pick one. Export the profile picture, banner, thumbnail template and favicon.</label></td></tr><tr><td>Tue 22 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd4"> Write the copy: channel description, bios, 10 hook lines, disclaimer, website about text.</label></td></tr><tr><td>Wed 23 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd5"> Create or rename the YouTube channel and Instagram professional account. Upload logo and banner. Set the link.</label></td></tr><tr><td>Thu 24 to Sun 27 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd6"> Record the batch: the welcome video and the first 10 shorts (the first 4 weeks of posts).</label></td></tr><tr><td>Mon 28 to Tue 29 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd7"> Edit, captions, covers, and the welcome video thumbnail.</label></td></tr><tr><td>Wed 30 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd8"> Website: new logo and tagline, updated /guide page, tracking links, email signup live.</label></td></tr><tr><td>Thu 31 Dec</td><td><label class="cl"><input type="checkbox" class="lc" id="cd9"> Schedule the first 2 weeks of posts. Test every link on a phone.</label></td></tr><tr><td>Fri 1 Jan 2027</td><td><label class="cl"><input type="checkbox" class="lc" id="cd10"> Launch: the first short (topic 1) and the welcome video on YouTube and Instagram.</label></td></tr></tbody>
+  </table></div>
+
+  <h3 class="h3s" id="decisions">The brand decisions, in order</h3>
+  <p class="sub">Decide in this order, because each choice limits the next: name, then domain, then tagline, then logo, then copy. A logo designed before the name is final gets redone.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Decision</th><th>Decide by</th><th>Options and checks</th></tr></thead>
+    <tbody>
+      <tr><td>1. Name</td><td>Thu 17 Dec</td><td class="wide">Three real options: keep "My Finance Freedom"; use "Freedom Planner", which is already the site title; or choose a new name. Pick the one that passes all checks: two words or three at most, easy to say and spell by ear, free as a YouTube handle and an Instagram handle, and no clash in the trademark registry. Using the same words on every platform matters more than the cleverness of the name.</td></tr>
+      <tr><td>2. Website domain</td><td>Fri 18 Dec</td><td class="wide">With 16 days to launch, keep myfinancefreedom.com as the home of the site. If you choose a new name and want its own domain, buy it now and redirect it to the current site, and move the site only after launch. Never launch with a link that may change.</td></tr>
+      <tr><td>3. Tagline</td><td>Fri 18 Dec</td><td class="wide">One line that says who it is for and what they get. Draft options to start from: "Simple money rules for Indian households", "Know your numbers. Reach your goals.", "Plan your money, one short at a time". Test 3 options on 5 people and keep the one they can repeat back.</td></tr>
+      <tr><td>4. Logo</td><td>Mon 21 Dec</td><td class="wide">Brief: a simple mark plus the name, readable at 110 px as a profile picture, working on light and dark backgrounds, colors that match the website. Needed files: profile picture 800 by 800, YouTube banner 2560 by 1440, thumbnail template 1280 by 720, favicon.</td></tr>
+      <tr><td>5. Copy</td><td>Tue 22 Dec</td><td class="wide">Channel description, Instagram bio, 10 hook lines for shorts, the disclaimer line, the "about" text for the website, and one call to action for the end of every video.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h3s">How the brand, tagline and domain link to the website</h3>
+  <p class="sub">The rule: the same name, tagline and one link everywhere. Every viewer should land on myfinancefreedom.com/guide and see the same brand they just watched.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Where</th><th>What appears</th></tr></thead>
+    <tbody>
+      <tr><td>YouTube name and handle</td><td class="wide">The brand name, with the same handle as Instagram.</td></tr>
+      <tr><td>YouTube banner</td><td class="wide">Logo, tagline, and the web address.</td></tr>
+      <tr><td>YouTube description</td><td class="wide">First two lines: what the channel is and the tagline. Third line: the guide link.</td></tr>
+      <tr><td>Instagram bio</td><td class="wide">Name, tagline, and one link to the guide. No link-tree page.</td></tr>
+      <tr><td>Every short and Reel</td><td class="wide">Last 2 seconds: logo and "Free guide: myfinancefreedom.com/guide". Same link in the pinned comment.</td></tr>
+      <tr><td>Friday recap video</td><td class="wide">Guide link in the first line of the description, then chapter timestamps.</td></tr>
+      <tr><td>Website header and /guide hero</td><td class="wide">Same logo and tagline, buttons for YouTube and Instagram, and an email signup.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sub" style="margin-top:14px">Use a different tracking tag on each link so you can see which source sends visitors:</p>
+<pre>myfinancefreedom.com/guide?utm_source=instagram&amp;utm_medium=bio
+myfinancefreedom.com/guide?utm_source=youtube&amp;utm_medium=short
+myfinancefreedom.com/guide?utm_source=youtube&amp;utm_medium=long</pre>
+  <div class="note">I could read only the page title and description of myfinancefreedom.com/guide, which show the names "Freedom Planner" and "My Finance Freedom". Check the rest of the site yourself against the list below.</div>
+
+  <h3 class="h3s">First video: the welcome video, Friday 1 January</h3>
+  <p class="sub">About 8 minutes. This is the first long video (L1). Your list ended at "What is", so I took it as "What is the channel and what do viewers get".</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Time</th><th>Part</th><th>What to cover</th></tr></thead>
+    <tbody>
+      <tr><td>0:00</td><td>Hook</td><td class="wide">One surprising number or question, such as how long it takes money to double at 8 percent (the Rule of 72). Promise what the viewer gets by the end.</td></tr>
+      <tr><td>0:30</td><td>Introduction</td><td class="wide">Who you are, your background in building products, and the brand name and tagline.</td></tr>
+      <tr><td>1:30</td><td>What we are trying to solve</td><td class="wide">The problem: many households earn, save and borrow without a clear plan, and finance advice is full of jargon and product sales. Use one relatable example.</td></tr>
+      <tr><td>3:00</td><td>What is our aim</td><td class="wide">Help every viewer understand their numbers and reach their money goals, with simple rules before complex products.</td></tr>
+      <tr><td>4:30</td><td>What is our focus</td><td class="wide">India first, practical rules and examples in rupees, the topics you will cover (budgets, debt, investing, retirement, tax), and the planned personal finance simulator tool.</td></tr>
+      <tr><td>6:00</td><td>What is [the brand] and what you get</td><td class="wide">A short every third day, a Friday recap with takeaways, and the free guide on the website.</td></tr>
+      <tr><td>7:30</td><td>Call to action</td><td class="wide">Subscribe and follow, open the guide, and say what the first topic is on Monday.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note">Say on screen and in the description that the content is educational and not investment advice.</div>
+
+  <h3 class="h3s">Website improvements before launch</h3>
+  <ul class="chk"><li><input type="checkbox" class="lc" id="wb0"><label for="wb0">Use one name and one tagline on the page title, headings, footer and share cards. The /guide page title currently reads "Freedom Planner" while the domain says "My Finance Freedom".</label></li><li><input type="checkbox" class="lc" id="wb1"><label for="wb1">Add the new logo and favicon.</label></li><li><input type="checkbox" class="lc" id="wb2"><label for="wb2">Put a short hero on /guide: what this guide gives, who it is for, and a single email signup.</label></li><li><input type="checkbox" class="lc" id="wb3"><label for="wb3">Add buttons to the YouTube channel and Instagram profile in the header and footer.</label></li><li><input type="checkbox" class="lc" id="wb4"><label for="wb4">Add share cards (preview image, title, description) so links look right in WhatsApp and Instagram.</label></li><li><input type="checkbox" class="lc" id="wb5"><label for="wb5">Add tracking links and analytics so you can see which short or video sent each visitor.</label></li><li><input type="checkbox" class="lc" id="wb6"><label for="wb6">Add a plain disclaimer page: educational content, not investment advice, and what the site does not sell.</label></li><li><input type="checkbox" class="lc" id="wb7"><label for="wb7">Create a "Start here" page that points beginners to the first 5 videos.</label></li><li><input type="checkbox" class="lc" id="wb8"><label for="wb8">Create a course waitlist page, ready before 1 March.</label></li><li><input type="checkbox" class="lc" id="wb9"><label for="wb9">Check speed and layout on a mid-range phone.</label></li></ul>
+
+  <h3 class="h3s">Promote the course</h3>
+  <p class="sub">I do not yet know what the course covers or its price, so the plan uses [the course] as a placeholder. Build trust first, then ask.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Month</th><th>Focus</th><th>Actions</th></tr></thead>
+    <tbody>
+      <tr><td>January</td><td class="wide">Launch and learn</td><td class="wide">No selling. Mention the free guide in every video. Track which topics bring the most guide visits.</td></tr>
+      <tr><td>February</td><td class="wide">Build the list</td><td class="wide">Offer a free checklist for email signups. Mention that a course is coming in one short a week. Put the waitlist page live by 1 March.</td></tr>
+      <tr><td>March</td><td class="wide">Announce and open</td><td class="wide">Course reveal in the Friday video on 5 March. Two weeks of waitlist promotion, with about 1 post in 4 pointing to it. Open enrolment around 22 March and close the 90 days with a results recap.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sub" style="margin-top:14px">Disclose any paid course clearly, show no income or return promises, and keep the educational disclaimer on every sales page.</p>
+
+  <h3 class="h3s" id="calendar">The first 30 shorts and 8 long videos</h3>
+  <p class="sub">Dates and topics come from your content list. Each short posts as a YouTube Short and an Instagram Reel on the same day, one every third day. The first 30 shorts run from Friday 1 January to Sunday 28 March 2027, which is day 87 of the 90.</p>
+  <div class="tbl cal"><table>
+    <thead><tr><th>#</th><th>Date</th><th>Short title</th><th>Section</th></tr></thead>
+    <tbody><tr><td>1</td><td>Fri 1 Jan</td><td>How Money Works: Banks, Interest and the Economy in Plain English</td><td>Money Basics and Myths</td></tr><tr><td>2</td><td>Sun 3 Jan</td><td>New Year Money Reset: Your Financial Goals for the Year</td><td>Annual Series and Yearly Specials</td></tr><tr><td>3</td><td>Wed 6 Jan</td><td>Financial Literacy 101: 25 Money Terms Everyone Should Know</td><td>Money Basics and Myths</td></tr><tr><td>4</td><td>Sat 9 Jan</td><td>Active, Passive and Portfolio Income: Know the Difference</td><td>Money Basics and Myths</td></tr><tr><td>5</td><td>Tue 12 Jan</td><td>Assets vs Liabilities: Is Your House Really an Asset?</td><td>Money Basics and Myths</td></tr><tr><td>6</td><td>Fri 15 Jan</td><td>10 Money Myths You Learned From Your Family</td><td>Money Basics and Myths</td></tr><tr><td>7</td><td>Mon 18 Jan</td><td>"Gold Never Falls" and Other Investing Myths</td><td>Money Basics and Myths</td></tr><tr><td>8</td><td>Thu 21 Jan</td><td>Why Rich People Think About Money Differently</td><td>Money Basics and Myths</td></tr><tr><td>9</td><td>Sun 24 Jan</td><td>Time Value of Money: Why 1 Lakh Today Beats 1 Lakh Tomorrow</td><td>Money Basics and Myths</td></tr><tr><td>10</td><td>Wed 27 Jan</td><td>Simple vs Compound Interest: See the Difference With Numbers</td><td>Money Basics and Myths</td></tr><tr><td>11</td><td>Sat 30 Jan</td><td>Nominal vs Effective Interest Rate: The APR Trap</td><td>Money Basics and Myths</td></tr><tr><td>12</td><td>Tue 2 Feb</td><td>Union Budget Explained: What Changes for Your Wallet</td><td>Annual Series and Yearly Specials</td></tr><tr><td>13</td><td>Fri 5 Feb</td><td>Your Money Personality: Spender, Saver or Investor?</td><td>Money Basics and Myths</td></tr><tr><td>14</td><td>Mon 8 Feb</td><td>The 5 Stages of Financial Life</td><td>Money Basics and Myths</td></tr><tr><td>15</td><td>Thu 11 Feb</td><td>How to Read Financial News Without Panicking</td><td>Money Basics and Myths</td></tr><tr><td>16</td><td>Sun 14 Feb</td><td>Where to Learn Money: Best Books, Channels and Free Courses</td><td>Money Basics and Myths</td></tr><tr><td>17</td><td>Wed 17 Feb</td><td>Financial Planner vs Advisor vs Distributor: Who Should You Trust?</td><td>Money Basics and Myths</td></tr><tr><td>18</td><td>Sat 20 Feb</td><td>How to Make Your First Monthly Budget</td><td>Budgeting</td></tr><tr><td>19</td><td>Tue 23 Feb</td><td>Zero-Based Budgeting Explained</td><td>Budgeting</td></tr><tr><td>20</td><td>Fri 26 Feb</td><td>The Envelope Method in the Digital Age</td><td>Budgeting</td></tr><tr><td>21</td><td>Mon 1 Mar</td><td>Pay Yourself First: Automate Your Savings</td><td>Budgeting</td></tr><tr><td>22</td><td>Thu 4 Mar</td><td>How to Track Expenses Without Going Crazy</td><td>Budgeting</td></tr><tr><td>23</td><td>Sun 7 Mar</td><td>Fixed vs Variable Expenses: Know the Difference</td><td>Budgeting</td></tr><tr><td>24</td><td>Wed 10 Mar</td><td>Needs vs Wants: How to Tell Honestly</td><td>Budgeting</td></tr><tr><td>25</td><td>Sat 13 Mar</td><td>How to Budget on an Irregular Income</td><td>Budgeting</td></tr><tr><td>26</td><td>Tue 16 Mar</td><td>Financial Year-End Checklist: Tax, Investments and Paperwork</td><td>Annual Series and Yearly Specials</td></tr><tr><td>27</td><td>Fri 19 Mar</td><td>How to Budget as a Couple</td><td>Budgeting</td></tr><tr><td>28</td><td>Mon 22 Mar</td><td>How to Budget on a Low Salary</td><td>Budgeting</td></tr><tr><td>29</td><td>Thu 25 Mar</td><td>Lifestyle Inflation: The Silent Wealth Killer</td><td>Budgeting</td></tr><tr><td>30</td><td>Sun 28 Mar</td><td>How to Cut 20% From Your Expenses</td><td>Budgeting</td></tr></tbody>
+  </table></div>
+  <p class="sub" style="margin-top:20px">The 8 long videos go out on Fridays on both platforms, from 1 January to 19 February. Each recap covers the shorts posted since the previous long video, with learnings and takeaways. The recaps continue every Friday after 19 February.</p>
+  <div class="tbl cal"><table>
+    <thead><tr><th>#</th><th>Date</th><th>Title</th><th>Covers</th></tr></thead>
+    <tbody><tr><td>L1</td><td>Fri 1 Jan</td><td>Welcome: what we are building and why</td><td>Introduction, the problem, our aim and our focus</td></tr><tr><td>L2</td><td>Fri 8 Jan</td><td>Recap: how money works, your New Year reset and 25 terms to know</td><td>Recaps shorts 1, 2, 3</td></tr><tr><td>L3</td><td>Fri 15 Jan</td><td>Recap: income types, assets vs liabilities and family money myths</td><td>Recaps shorts 4, 5, 6</td></tr><tr><td>L4</td><td>Fri 22 Jan</td><td>Recap: investing myths and how rich people think about money</td><td>Recaps shorts 7, 8</td></tr><tr><td>L5</td><td>Fri 29 Jan</td><td>Recap: time value of money and simple vs compound interest</td><td>Recaps shorts 9, 10</td></tr><tr><td>L6</td><td>Fri 5 Feb</td><td>Recap: the APR trap, the Union Budget and your money personality</td><td>Recaps shorts 11, 12, 13</td></tr><tr><td>L7</td><td>Fri 12 Feb</td><td>Recap: the 5 stages of financial life and reading financial news calmly</td><td>Recaps shorts 14, 15</td></tr><tr><td>L8</td><td>Fri 19 Feb</td><td>Recap: where to learn money and who to trust, planner, advisor or distributor</td><td>Recaps shorts 16, 17</td></tr></tbody>
+  </table></div>
+</section>
+<style>
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--line);display:grid;gap:14px}
+.tl li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.tl li::before{content:"";position:absolute;left:-31px;top:20px;width:15px;height:15px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl li.pre::before{background:var(--gate)}
+.tl-top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;margin-bottom:6px}
+.tl-m{font:800 18px var(--display)}
+.tl-p{font-size:13px;font-weight:600;color:var(--accent);background:var(--tint);border-radius:99px;padding:2px 10px}
+.tl-k{font-size:14px;color:var(--mute);margin-left:auto}
+.tl h4{margin:0 0 6px;font:600 17px var(--body)}
+.tl ul{margin:0 0 8px;padding-left:20px;display:grid;gap:3px}
+.tl .ms{font-size:14px;border-left:4px solid var(--gate);padding:4px 10px;background:var(--bg);border-radius:0 8px 8px 0}
+</style>
+<section id="timeline">
+  <h2>Month-by-month timeline</h2>
+  <p class="sub">One timeline from today to December 2031. It joins your launch plan with the original roadmap: positioning, format mix, compliance, playlists, title testing, series, community, production, collaborations, monetization and the year-end review.</p>
+  <ol class="tl">
+<li class="pre"><div class="tl-top"><span class="tl-m">Dec 2026</span><span class="tl-p">Phase 0</span><span class="tl-k">16 to 31 Dec</span></div><h4>Set the foundation</h4><ul><li style="all:unset;display:list-item">Decide name, domain, tagline, logo and copy</li><li style="all:unset;display:list-item">Write the one-sentence promise and a one-paragraph profile of your viewer: age, income range, what they search, what they fear getting wrong</li><li style="all:unset;display:list-item">Set the format mix: 70% evergreen explainers, 20% timely topics, 10% personal stories</li><li style="all:unset;display:list-item">Compliance: educational disclaimer on every video and page; check local rules on investment advice</li><li style="all:unset;display:list-item">Create 3 playlists, banner and thumbnail style; batch-record the welcome video and the first 10 shorts</li><li style="all:unset;display:list-item">Website: new brand, /guide page, tracking links, email signup</li></ul><div class="ms">Everything live-ready by Thu 31 Dec.</div></li>
+<li><div class="tl-top"><span class="tl-m">Jan 2027</span><span class="tl-p">Phase 1</span><span class="tl-k">11 shorts, 5 long videos</span></div><h4>Launch and learn</h4><ul><li style="all:unset;display:list-item">Fri 1 Jan: the first short and the welcome video on both platforms</li><li style="all:unset;display:list-item">A short every third day plus the Friday recap video</li><li style="all:unset;display:list-item">Write 5 title options per video; spend the most time on the first 30 seconds and the thumbnail</li><li style="all:unset;display:list-item">Add end screens and pinned comments with the guide link</li><li style="all:unset;display:list-item">Reply to every comment in the first 2 hours</li></ul><div class="ms">Week 4: average view duration above 40% on at least 3 videos.</div></li>
+<li><div class="tl-top"><span class="tl-m">Feb 2027</span><span class="tl-p">Phase 1</span><span class="tl-k">9 shorts, 3 long videos</span></div><h4>Build the list</h4><ul><li style="all:unset;display:list-item">Offer a free checklist for email signups</li><li style="all:unset;display:list-item">Review analytics every Saturday: click-through rate, view duration, subscribers gained</li><li style="all:unset;display:list-item">Mention in one short a week that a course is coming</li><li style="all:unset;display:list-item">Finish the website: share cards, disclaimer page, Start here page</li><li style="all:unset;display:list-item">Waitlist page live by Mon 1 Mar</li></ul><div class="ms">List your 5 best-performing titles.</div></li>
+<li><div class="tl-top"><span class="tl-m">Mar 2027</span><span class="tl-p">Phase 1</span><span class="tl-k">10 shorts, 30 total</span></div><h4>Announce and open the course</h4><ul><li style="all:unset;display:list-item">Fri 5 Mar: course reveal in the Friday video</li><li style="all:unset;display:list-item">Two weeks of waitlist promotion, about 1 post in 4</li><li style="all:unset;display:list-item">Open enrolment around Mon 22 Mar</li><li style="all:unset;display:list-item">Day 90 review on Wed 31 Mar: what worked, what to drop</li></ul><div class="ms">Gate to Phase 2: 30 shorts and 8 long videos live, email list started, course open.</div></li>
+<li><div class="tl-top"><span class="tl-m">Apr 2027</span><span class="tl-p">Phase 2</span></div><h4>Find your formula</h4><ul><li style="all:unset;display:list-item">Launch a named 10-part series from your best topic</li><li style="all:unset;display:list-item">List 30 questions viewers ask; answer them in videos</li><li style="all:unset;display:list-item">Rewrite titles and descriptions of older videos</li></ul></li>
+<li><div class="tl-top"><span class="tl-m">May 2027</span><span class="tl-p">Phase 2</span></div><h4>Community</h4><ul><li style="all:unset;display:list-item">Weekly community post and a live Q&amp;A</li><li style="all:unset;display:list-item">Add Instagram carousels: checklists and one-page summaries</li><li style="all:unset;display:list-item">Review the course launch and fix what students asked for</li></ul></li>
+<li><div class="tl-top"><span class="tl-m">Jun 2027</span><span class="tl-p">Phase 2</span></div><h4>Prove the formula</h4><ul><li style="all:unset;display:list-item">Finish the series</li><li style="all:unset;display:list-item">Check you can say what the channel is in one sentence</li><li style="all:unset;display:list-item">Aim for about 500 subscribers</li></ul><div class="ms">Gate to Phase 3: one video above 5,000 views.</div></li>
+<li><div class="tl-top"><span class="tl-m">Jul 2027</span><span class="tl-p">Phase 3</span></div><h4>Raise production quality</h4><ul><li style="all:unset;display:list-item">Better audio, simple b-roll and graphics</li><li style="all:unset;display:list-item">Build a repeatable editing template</li></ul></li>
+<li><div class="tl-top"><span class="tl-m">Aug 2027</span><span class="tl-p">Phase 3</span></div><h4>Collaborate</h4><ul><li style="all:unset;display:list-item">Pitch 5 similar-size creators; appear on 2</li><li style="all:unset;display:list-item">Do 2 to 3 joint Reels or Lives</li></ul></li>
+<li><div class="tl-top"><span class="tl-m">Sep 2027</span><span class="tl-p">Phase 3</span></div><h4>Monetize</h4><ul><li style="all:unset;display:list-item">Apply to the YouTube Partner Program once eligible</li><li style="all:unset;display:list-item">Add a second free resource and grow the email list to 300</li></ul><div class="ms">Gate to Phase 4: application sent, 300 on the list.</div></li>
+<li><div class="tl-top"><span class="tl-m">Oct 2027</span><span class="tl-p">Phase 4</span></div><h4>Add a second income</h4><ul><li style="all:unset;display:list-item">Run a second course round, or add a template, affiliate links you have used, or sponsors</li><li style="all:unset;display:list-item">Disclose every paid relationship</li></ul></li>
+<li><div class="tl-top"><span class="tl-m">Nov 2027</span><span class="tl-p">Phase 4</span></div><h4>Systemize</h4><ul><li style="all:unset;display:list-item">Content calendar 3 months ahead</li><li style="all:unset;display:list-item">Reusable script and thumbnail templates; outsource editing if affordable</li></ul></li>
+<li><div class="tl-top"><span class="tl-m">Dec 2027</span><span class="tl-p">Phase 4</span></div><h4>Review and reset</h4><ul><li style="all:unset;display:list-item">Full-year analytics review; retire weak formats</li><li style="all:unset;display:list-item">Publish a "year one" video</li><li style="all:unset;display:list-item">Set year-two targets</li></ul><div class="ms">End of 2027: about 52 long videos, 1,000 to 5,000 subscribers, course earning income.</div></li>
+<li><div class="tl-top"><span class="tl-m">Jan to Jun 2028</span><span class="tl-p">Phase 5</span></div><h4>Year two begins</h4><ul><li style="all:unset;display:list-item">Post topics 123 to 183, re-checking tax and rate topics before each goes out</li><li style="all:unset;display:list-item">Review year one and set year-two targets by 10 Jan</li><li style="all:unset;display:list-item">Refresh and repost the yearly specials, such as the New Year reset and the Union Budget explainer</li><li style="all:unset;display:list-item">Plan the next course round from student feedback</li></ul></li>
+<li><div class="tl-top"><span class="tl-m">Jul to Dec 2028</span><span class="tl-p">Phase 5</span></div><h4>Deepen and refresh</h4><ul><li style="all:unset;display:list-item">Post topics 184 to 245</li><li style="all:unset;display:list-item">Run the second or advanced course round</li><li style="all:unset;display:list-item">If the finance simulator is ready, link videos to it</li></ul><div class="ms">Gate to year three: year-two topics posted, targets reviewed, one clear plan for the next 12 months.</div></li>
+<li><div class="tl-top"><span class="tl-m">2029 to 2031</span><span class="tl-p">Phase 6</span></div><h4>Years three to five</h4><ul><li style="all:unset;display:list-item">Post topics 246 to 610, which run to 29 Dec 2031</li><li style="all:unset;display:list-item">Each January: yearly review, new targets and a refresh of the 10 yearly specials</li><li style="all:unset;display:list-item">Retire or update older videos whose rules, rates or tax details have changed</li><li style="all:unset;display:list-item">Decide each year whether to add advanced series or new products</li></ul><div class="ms">End of 2031: the full 610-topic list is posted and you have a clear view of what comes next.</div></li>
+  </ol>
+</section>
+<section id="phases">
+  <h2>Seven phases from pre-launch to year five</h2>
+  <p class="sub">Phase 0 is the 16 days before launch and Phase 1 is the 90-day launch above. Tick items off as you finish them. Your ticks stay in this browser.</p>
+  <div class="phases">
+    <article class="phase" data-phase="p0">
+      <span class="tag">Phase 0: pre-launch · 16 to 31 Dec 2026</span>
+      <h3>Decide, build and batch-record</h3>
+      <p>Sixteen days to settle the brand, set up both accounts and the website, and record the first weeks of content.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <ul>
+        <li><input type="checkbox" id="p0a"><label for="p0a">Decide name, domain, tagline, logo and copy</label></li>
+        <li><input type="checkbox" id="p0b"><label for="p0b">Write the one-sentence promise and the viewer profile</label></li>
+        <li><input type="checkbox" id="p0c"><label for="p0c">Create the YouTube channel and Instagram account with logo, banner and links</label></li>
+        <li><input type="checkbox" id="p0d"><label for="p0d">Record the welcome video and the first 10 shorts</label></li>
+        <li><input type="checkbox" id="p0e"><label for="p0e">Update the website and /guide page, add tracking links and email signup</label></li>
+        <li><input type="checkbox" id="p0f"><label for="p0f">Schedule the first 2 weeks and test every link on a phone</label></li>
+      </ul>
+      <div class="gate"><b>Gate to launch.</b> Brand final, both accounts ready, first 2 weeks scheduled, website links tested. If the brand is not final by 24 Dec, launch with the current names and change them later.</div>
+    </article>
+    <article class="phase" data-phase="p1">
+      <span class="tag">Phase 1: days 1 to 90 · 1 Jan to 31 Mar 2027</span>
+      <h3>Brand, launch and first course promotion</h3>
+      <p>Decide the brand before launch, publish the first 30 shorts and 8 long videos, improve the website, and start promoting the course.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <ul>
+        <li><input type="checkbox" id="p1a"><label for="p1a">Before 1 Jan: decide name, domain, tagline, logo and copy</label></li>
+        <li><input type="checkbox" id="p1b"><label for="p1b">Launch day: the first short and the welcome video on both platforms</label></li>
+        <li><input type="checkbox" id="p1c"><label for="p1c">Post a short every third day and a Friday recap; finish the first 30 shorts and 8 long videos</label></li>
+        <li><input type="checkbox" id="p1d"><label for="p1d">Improve the website and /guide page, add tracking links and email signup</label></li>
+        <li><input type="checkbox" id="p1e"><label for="p1e">Course: free checklist in February, waitlist live by 1 March, reveal on 5 March, open enrolment around 22 March</label></li>
+      </ul>
+      <div class="gate"><b>Gate to Phase 2.</b> The first 30 shorts and 8 long videos are live on both platforms, the brand is the same everywhere, guide visits are tracked by source, an email list has started, and the course has opened. Keep your best 5 titles for Phase 2.</div>
+    </article>
+    <article class="phase" data-phase="p2">
+      <span class="tag">Phase 2: Apr to Jun 2027</span>
+      <h3>Find your formula</h3>
+      <p>Turn the winners into series, grow to about 500 subscribers, and learn from the course launch.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <ul>
+        <li><input type="checkbox" id="p2a"><label for="p2a">Launch a named 10-part series from your best topic</label></li>
+        <li><input type="checkbox" id="p2b"><label for="p2b">Rewrite titles and descriptions of older videos using the 30-short results</label></li>
+        <li><input type="checkbox" id="p2c"><label for="p2c">Answer 30 viewer questions in videos</label></li>
+        <li><input type="checkbox" id="p2d"><label for="p2d">Add Instagram carousels: checklists and one-page summaries</label></li>
+        <li><input type="checkbox" id="p2e"><label for="p2e">Review the course launch: what viewers asked, what they bought, what to change</label></li>
+      </ul>
+      <div class="gate"><b>Gate to Phase 3.</b> 60 or more videos total, one video above 5,000 views, and a one-sentence answer to "what is my channel".</div>
+    </article>
+    <article class="phase" data-phase="p3">
+      <span class="tag">Phase 3: Jul to Sep 2027</span>
+      <h3>Scale and reach monetization</h3>
+      <p>Reach Partner Program eligibility, widen reach through collaborations, and grow the email list.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <ul>
+        <li><input type="checkbox" id="p3a"><label for="p3a">Better audio, simple b-roll, a repeatable editing template</label></li>
+        <li><input type="checkbox" id="p3b"><label for="p3b">Pitch 5 similar-size creators; appear on 2</label></li>
+        <li><input type="checkbox" id="p3c"><label for="p3c">Collaborate on 2 to 3 Reels or Lives</label></li>
+        <li><input type="checkbox" id="p3d"><label for="p3d">Grow the email list to 300 with a second free resource</label></li>
+        <li><input type="checkbox" id="p3e"><label for="p3e">Apply to the YouTube Partner Program once eligible</label></li>
+      </ul>
+      <div class="gate"><b>Gate to Phase 4.</b> Application submitted or approved, 1,000 subscribers or a clear plan to reach them, 300 on the email list. Check current thresholds on YouTube Help: the main route has been 1,000 subscribers and 4,000 public watch hours, or 10 million public Shorts views in 90 days.</div>
+    </article>
+    <article class="phase" data-phase="p4">
+      <span class="tag">Phase 4: Oct to Dec 2027</span>
+      <h3>Diversify and systemize</h3>
+      <p>Do not depend on ads alone, and make the weekly routine run in about 13 hours.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <ul>
+        <li><input type="checkbox" id="p4a"><label for="p4a">Run the second course round or add one more income: template, affiliate links you have used, or sponsors</label></li>
+        <li><input type="checkbox" id="p4b"><label for="p4b">Build a content calendar 3 months ahead</label></li>
+        <li><input type="checkbox" id="p4c"><label for="p4c">Reusable script and thumbnail templates; outsource editing if affordable</label></li>
+        <li><input type="checkbox" id="p4d"><label for="p4d">Full-year analytics review; retire weak formats</label></li>
+        <li><input type="checkbox" id="p4e"><label for="p4e">Publish a "year one" video and set year-two targets</label></li>
+      </ul>
+      <div class="gate"><b>Year-end targets.</b> About 52 long videos, 1,000 to 5,000 subscribers, Partner Program active, 300 or more on the email list, and a course earning income. These are realistic ranges, not guarantees.</div>
+    </article>
+    <article class="phase" data-phase="p5">
+      <span class="tag">Phase 5: year two · 2028</span>
+      <h3>Deepen and refresh</h3>
+      <p>Year two covers topics 123 to 245. Use it to keep the content accurate, refresh the yearly specials and build on what year one proved.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <ul>
+        <li><input type="checkbox" id="p5a"><label for="p5a">Post topics 123 to 245 from 1 Jan to 31 Dec 2028</label></li>
+        <li><input type="checkbox" id="p5b"><label for="p5b">Re-check every tax, rule and rate topic before posting</label></li>
+        <li><input type="checkbox" id="p5c"><label for="p5c">Refresh and repost the 10 yearly specials: New Year reset, Union Budget, year-end checklist and more</label></li>
+        <li><input type="checkbox" id="p5d"><label for="p5d">Run a second or advanced course round based on student feedback</label></li>
+        <li><input type="checkbox" id="p5e"><label for="p5e">If the finance simulator is ready, link videos to it and offer it as the next step after the guide</label></li>
+      </ul>
+      <div class="gate"><b>Gate to year three.</b> Year-two topics posted, targets reviewed, and one clear plan for the next 12 months.</div>
+    </article>
+    <article class="phase" data-phase="p6">
+      <span class="tag">Phase 6: years 3 to 5 · 2029 to 2031</span>
+      <h3>Go deeper and keep it current</h3>
+      <p>The list runs to topic 610 on 29 December 2031, with deeper series on mutual funds, stocks, derivatives, global investing, retirement and real-life money makeovers.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <ul>
+        <li><input type="checkbox" id="p6a"><label for="p6a">Post topics 246 to 610 in list order</label></li>
+        <li><input type="checkbox" id="p6b"><label for="p6b">Each January: yearly review, new targets and the refresh of the yearly specials</label></li>
+        <li><input type="checkbox" id="p6c"><label for="p6c">Retire or update older videos whose rules, rates or tax details have changed</label></li>
+        <li><input type="checkbox" id="p6d"><label for="p6d">Turn the strongest series into courses, tools or books</label></li>
+        <li><input type="checkbox" id="p6e"><label for="p6e">Decide the plan for the years after 2031</label></li>
+      </ul>
+      <div class="gate"><b>End of 2031.</b> All 610 topics posted, yearly reviews done, and a clear next chapter.</div>
+    </article>
+  </div>
+</section>
+
+
+<style>
+.lib-tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.lib-tools input{flex:1 1 240px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+.lib-tools button{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px var(--body);cursor:pointer}
+.lib-tools button:hover{border-color:var(--accent);color:var(--accent)}
+.lib-tools input:focus-visible,.lib-tools button:focus-visible,details.wk summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lib-meta{color:var(--mute);font-size:15px;margin:0 0 12px}
+.ph-head{font:800 18px var(--display);margin:22px 0 8px;color:var(--accent)}
+details.wk{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+details.wk summary{cursor:pointer;padding:12px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;list-style:none}
+details.wk summary::-webkit-details-marker{display:none}
+.wk-n{font:800 14px var(--display);color:var(--accent);background:var(--tint);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.wk-t{font-weight:600;min-width:0}
+.wk-c{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.wk-p{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.wk-body{padding:4px 16px 16px;border-top:1px solid var(--line)}
+.wk-plan{font-size:14px;color:var(--mute);margin:10px 0}
+.tp{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tp li{display:grid;grid-template-columns:auto auto 1fr auto;gap:10px;align-items:start}
+.tp input{margin-top:5px;width:17px;height:17px;accent-color:var(--accent)}
+.tp .no{color:var(--mute);font-variant-numeric:tabular-nums;min-width:2.4em}
+.tp input:checked ~ label{color:var(--mute);text-decoration:line-through}
+.tp .role{font-size:12px;font-weight:600;border-radius:99px;padding:2px 9px;background:var(--tint);color:var(--accent);white-space:nowrap}
+.tp .role.res{background:transparent;border:1px solid var(--line);color:var(--mute)}
+@media (max-width:520px){.wk-p{display:none}details.wk summary{grid-template-columns:auto 1fr}}
+</style>
+<style>
+.lib-tools select{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;max-width:100%}
+.lib-tools select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lib-tools label.opt{display:flex;gap:8px;align-items:center;font-size:15px;padding:0 6px}
+details.yr{margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+details.yr>summary{cursor:pointer;padding:14px 18px;font:800 20px var(--display);display:flex;justify-content:space-between;gap:12px;list-style:none}
+details.yr>summary::-webkit-details-marker{display:none}
+details.yr>summary span{font:400 14px var(--body);color:var(--mute)}
+details.yr>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mo{font:600 14px var(--body);color:var(--accent);background:var(--tint);padding:6px 18px;margin:0}
+.ls{list-style:none;margin:0;padding:0}
+.ls li{display:grid;grid-template-columns:auto 3em 5.6em 1fr;gap:6px 10px;padding:8px 18px;border-top:1px solid var(--line);align-items:start}
+.ls li input{margin-top:5px;width:17px;height:17px;accent-color:var(--accent)}
+.ls .no,.ls .dt{color:var(--mute);font-variant-numeric:tabular-nums;font-size:15px;padding-top:1px}
+.ls .tt{min-width:0}
+.ls .tt small{display:block;color:var(--mute);font-size:13px}
+.ls .sp{font-size:12px;font-weight:600;color:var(--gate);border:1px solid var(--gate);border-radius:99px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+.ls li input:checked ~ .tt{color:var(--mute);text-decoration:line-through}
+@media (max-width:560px){.ls li{grid-template-columns:auto 2.6em 1fr}.ls .dt{display:none}}
+</style>
+<section id="library">
+  <h2>Content list: 610 topics, 2027 to 2031</h2>
+  <p class="sub">Your list in posting order, one short every third day from Friday 1 January 2027 to Wednesday 29 December 2031: 122 in year one and about 122 a year after. Ten yearly specials, such as the Union Budget explainer, are marked "Repeats yearly" and are refreshed and reposted each year. Search, filter by year or section, and tick topics off as you post them.</p>
+  <div class="lib-tools">
+    <input type="search" id="lib-q" placeholder="Search topics, for example SIP or tax" aria-label="Search topics">
+    <select id="lib-y" aria-label="Filter by year"><option value="0">All years</option><option value="1">Year 1 (2027)</option><option value="2">Year 2 (2028)</option><option value="3">Year 3 (2029)</option><option value="4">Year 4 (2030)</option><option value="5">Year 5 (2031)</option></select>
+    <select id="lib-s" aria-label="Filter by section"><option value="-1">All sections</option></select>
+    <label class="opt"><input type="checkbox" id="lib-sp"> Yearly specials only</label>
+    <button type="button" id="lib-copy">Copy list as text</button>
+  </div>
+  <p class="lib-meta" id="lib-meta"></p>
+  <div id="lib-list"></div>
+</section>
+
+<style>
+.tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
+th{font:600 14px var(--body);color:var(--mute);background:var(--tint)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px;align-items:start}
+</style>
+<section id="schedule">
+  <h2>Posting schedule</h2>
+  <p class="sub">A short every third day, as in your content list: about 10 a month and 122 in year one. The same clip goes out as a YouTube Short and an Instagram Reel. Because the dates step by 3 days they fall on different weekdays, so schedule from the list, not from a weekly routine. Every Friday a recap video goes out on both platforms. Skip it in a busy week; the shorts keep going.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>When</th><th>YouTube</th><th>Instagram</th></tr></thead>
+    <tbody>
+      <tr><td>Every 3rd day</td><td>The next short from the content list (under 60 sec)</td><td>Same clip as a Reel, with its own caption and cover</td></tr>
+      <tr><td>Friday</td><td>Recap video (8 to 12 min): the week's shorts, key learnings and takeaways</td><td>The recap as a longer video or Reel. Instagram's length limits change, so check them and post a highlight cut if the full video does not fit.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sub" style="margin-top:14px">Post at the same time each day, change the caption and first line per platform, remove other apps' watermarks, and keep a 2-week buffer of finished shorts.</p>
+</section>
+
+<section id="workflow">
+  <div class="two">
+    <div>
+      <h2>Weekly workflow</h2>
+      <p class="sub">About 13 hours: 2 to 3 shorts and 1 recap video a week.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Day</th><th>Task</th><th>Hours</th></tr></thead>
+        <tbody>
+          <tr><td>Mon</td><td>Research the next 2 to 3 topics, write the scripts and the recap outline</td><td>3</td></tr>
+          <tr><td>Tue</td><td>Record the week's shorts</td><td>1.5</td></tr>
+          <tr><td>Wed</td><td>Record the recap video (summary, learnings, takeaways)</td><td>2</td></tr>
+          <tr><td>Thu</td><td>Edit shorts, captions and covers</td><td>2.5</td></tr>
+          <tr><td>Fri</td><td>Edit the recap video, thumbnail, upload</td><td>3</td></tr>
+          <tr><td>Sat</td><td>Schedule next week's posts, reply to comments, check analytics</td><td>1.5</td></tr>
+        </tbody>
+      </table></div>
+      <p class="sub" style="margin-top:12px">Work one week ahead so the next short is always ready.</p>
+    </div>
+    <div>
+      <h2>Weekly KPIs</h2>
+      <p class="sub">Check these once a week.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Metric</th><th>Target</th></tr></thead>
+        <tbody>
+          <tr><td>Click-through rate</td><td>4% or higher</td></tr>
+          <tr><td>Average view duration</td><td>40% or higher</td></tr>
+          <tr><td>Subscribers per video</td><td>Rising trend</td></tr>
+          <tr><td>Upload consistency</td><td>90% of weeks</td></tr>
+          <tr><td>Instagram saves and shares</td><td>Rising per post</td></tr>
+          <tr><td>Profile visits and link clicks</td><td>Rising per week</td></tr>
+        </tbody>
+      </table></div>
+      <p class="sub" style="margin-top:12px">Drop the Instagram format with the lowest saves after 8 weeks.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.risk{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gate);border-radius:10px;padding:14px 16px}
+.risk b{font-family:var(--display);display:block;margin-bottom:4px}
+.risk p{margin:0;color:var(--mute);font-size:15px}
+footer{margin-top:44px;color:var(--mute);font-size:14px}
+</style>
+<section id="risks">
+  <h2>Risks and cautions</h2>
+  <p class="sub">Finance content has rules other niches do not.</p>
+  <div class="risks">
+    <div class="risk"><b>Regulation</b><p>Personal investment advice or tips on named securities can require registration. Stay educational, disclose sponsors and affiliates, and check local rules, such as SEBI in India.</p></div>
+    <div class="risk"><b>Burnout</b><p>Most channels stall between months 3 and 6. Batch-record before launch and keep a 2-video buffer.</p></div>
+    <div class="risk"><b>Slow early growth</b><p>Under 1,000 subscribers in year one is common. Judge progress by the gates, not by one video.</p></div>
+    <div class="risk"><b>Trust</b><p>Never show real account balances, and correct errors openly in a pinned comment.</p></div>
+  </div>
+  <footer>Educational, not financial advice. Partner Program thresholds change, so confirm them on YouTube Help.</footer>
+</section>
+</div>
+
+<script>
+(function(){
+  var KEY="finance-roadmap-checks", saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+  var boxes=document.querySelectorAll('.phase input[type=checkbox]');
+  function update(){
+    document.querySelectorAll('.phase').forEach(function(p){
+      var all=p.querySelectorAll('input'),done=p.querySelectorAll('input:checked');
+      p.querySelector('.progress i').style.width=(100*done.length/all.length)+'%';
+    });
+  }
+  boxes.forEach(function(b){
+    if(saved[b.id])b.checked=true;
+    b.addEventListener('change',function(){
+      saved[b.id]=b.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
+      update();
+    });
+  });
+  update();
+})();
+</script>
+
+<script>
+(function(){
+  var D={"secs":["Money Basics and Myths","Annual Series and Yearly Specials","Budgeting","Saving and Emergency Funds","Debt and Credit","Rules of Thumb and Formulas","Banking and Everyday Money","Credit Cards and Credit Score","Money Mindset and Behavior","Can I Afford It?","Loans in Detail","Rent vs Buy and Property","Real Estate Deep Dive","Investing Basics","Low Risk, High Return","Insurance","Insurance Deep Dive","Tax","Tax Deep Dive","Income and Career","Business and Side Hustle Finance","Family and Life Stages","Special Situations","Money Psychology and Habits","Mutual Funds, Stocks and Other Assets","Mutual Funds Deep Dive","Stock Fundamentals Deep Dive","Stock Market Foundations","Equity: Analysis and Trading","Technical Analysis and Trading Psychology","Derivatives: Futures","Derivatives: Options","Options and Futures Advanced","Currency","Bonds and Commodities","Bonds, Gold and Currency Advanced","Macro, Risk and Trading Tax","Economy and Market History","Global and Alternative Investing","Technology, AI and Fintech","Retirement and FIRE","Retirement and Wealth Deep Dive","Scams and Common Mistakes","Tools and Roadmaps","Money Makeovers and Case Studies"],"items":[[1,"2027-01-01",1,0,"How Money Works: Banks, Interest and the Economy in Plain English",0],[2,"2027-01-03",1,1,"New Year Money Reset: Your Financial Goals for the Year",1],[3,"2027-01-06",1,0,"Financial Literacy 101: 25 Money Terms Everyone Should Know",0],[4,"2027-01-09",1,0,"Active, Passive and Portfolio Income: Know the Difference",0],[5,"2027-01-12",1,0,"Assets vs Liabilities: Is Your House Really an Asset?",0],[6,"2027-01-15",1,0,"10 Money Myths You Learned From Your Family",0],[7,"2027-01-18",1,0,"\"Gold Never Falls\" and Other Investing Myths",0],[8,"2027-01-21",1,0,"Why Rich People Think About Money Differently",0],[9,"2027-01-24",1,0,"Time Value of Money: Why 1 Lakh Today Beats 1 Lakh Tomorrow",0],[10,"2027-01-27",1,0,"Simple vs Compound Interest: See the Difference With Numbers",0],[11,"2027-01-30",1,0,"Nominal vs Effective Interest Rate: The APR Trap",0],[12,"2027-02-02",1,1,"Union Budget Explained: What Changes for Your Wallet",1],[13,"2027-02-05",1,0,"Your Money Personality: Spender, Saver or Investor?",0],[14,"2027-02-08",1,0,"The 5 Stages of Financial Life",0],[15,"2027-02-11",1,0,"How to Read Financial News Without Panicking",0],[16,"2027-02-14",1,0,"Where to Learn Money: Best Books, Channels and Free Courses",0],[17,"2027-02-17",1,0,"Financial Planner vs Advisor vs Distributor: Who Should You Trust?",0],[18,"2027-02-20",1,2,"How to Make Your First Monthly Budget",0],[19,"2027-02-23",1,2,"Zero-Based Budgeting Explained",0],[20,"2027-02-26",1,2,"The Envelope Method in the Digital Age",0],[21,"2027-03-01",1,2,"Pay Yourself First: Automate Your Savings",0],[22,"2027-03-04",1,2,"How to Track Expenses Without Going Crazy",0],[23,"2027-03-07",1,2,"Fixed vs Variable Expenses: Know the Difference",0],[24,"2027-03-10",1,2,"Needs vs Wants: How to Tell Honestly",0],[25,"2027-03-13",1,2,"How to Budget on an Irregular Income",0],[26,"2027-03-16",1,1,"Financial Year-End Checklist: Tax, Investments and Paperwork",1],[27,"2027-03-19",1,2,"How to Budget as a Couple",0],[28,"2027-03-22",1,2,"How to Budget on a Low Salary",0],[29,"2027-03-25",1,2,"Lifestyle Inflation: The Silent Wealth Killer",0],[30,"2027-03-28",1,2,"How to Cut 20% From Your Expenses",0],[31,"2027-03-31",1,2,"The No-Spend Challenge: 30 Days to Reset",0],[32,"2027-04-03",1,2,"Best Budgeting Apps and Spreadsheets Compared",0],[33,"2027-04-06",1,2,"How to Do a Monthly Money Review in 30 Minutes",0],[34,"2027-04-09",1,3,"How Big Should Your Emergency Fund Be?",0],[35,"2027-04-12",1,1,"Appraisal Season: How to Plan Your Hike",1],[36,"2027-04-15",1,3,"Where to Keep Your Emergency Fund",0],[37,"2027-04-18",1,3,"How to Build an Emergency Fund From Zero",0],[38,"2027-04-21",1,3,"Sinking Funds: Save for Expenses You Know Are Coming",0],[39,"2027-04-24",1,3,"How to Save for a Short-Term Goal",0],[40,"2027-04-27",1,3,"Savings Account vs Liquid Fund vs Fixed Deposit",0],[41,"2027-04-30",1,3,"How to Save Your First 1 Lakh",0],[42,"2027-05-03",1,3,"How to Save 50% of Your Income",0],[43,"2027-05-06",1,3,"Automating Your Money: The Set-and-Forget System",0],[44,"2027-05-09",1,3,"The Power of Small Savings: 100 a Day",0],[45,"2027-05-12",1,3,"How to Save on Groceries, Fuel and Utilities",0],[46,"2027-05-15",1,3,"How to Stop Overspending on Online Shopping",0],[47,"2027-05-18",1,3,"Subscription Audit: Cancel What You Don't Use",0],[48,"2027-05-21",1,3,"How to Save Money on a Wedding",0],[49,"2027-05-24",1,3,"How to Save for a Vacation Without Debt",0],[50,"2027-05-27",1,4,"Good Debt vs Bad Debt",0],[51,"2027-05-30",1,4,"Debt Snowball vs Debt Avalanche",0],[52,"2027-06-02",1,4,"How to Get Out of Credit Card Debt",0],[53,"2027-06-05",1,1,"Back-to-School Season: How to Budget Fees and Costs",1],[54,"2027-06-08",1,4,"How Credit Card Interest Really Works",0],[55,"2027-06-11",1,4,"How to Build a Credit Score From Scratch",0],[56,"2027-06-14",1,4,"What Is a Good Credit Score and How Do You Improve It?",0],[57,"2027-06-17",1,4,"Should You Prepay Your Loan or Invest?",0],[58,"2027-06-20",1,4,"Debt-to-Income Ratio: What Lenders Check",0],[59,"2027-06-23",1,4,"How to Choose a Personal Loan",0],[60,"2027-06-26",1,4,"EMI Explained: Principal vs Interest",0],[61,"2027-06-29",1,4,"Fixed vs Floating Interest Rates",0],[62,"2027-07-02",1,4,"Debt Consolidation: When It Helps and When It Hurts",0],[63,"2027-07-05",1,1,"Mid-Year Portfolio Review: What to Check and Fix",1],[64,"2027-07-08",1,4,"How to Negotiate With Lenders",0],[65,"2027-07-11",1,4,"Buy Now Pay Later: Convenient or Dangerous?",0],[66,"2027-07-14",1,4,"What to Do When You Can't Repay a Loan",0],[67,"2027-07-17",1,5,"Rule of 72: How Fast Will Your Money Double?",0],[68,"2027-07-20",1,5,"Rule of 114: How Fast Will Your Money Triple?",0],[69,"2027-07-23",1,5,"Rule of 144: How Fast Will Your Money Quadruple?",0],[70,"2027-07-26",1,5,"The 4% Rule: How Much Do You Need to Retire?",0],[71,"2027-07-29",1,5,"The 50/30/20 Rule: A Simple Budget That Works",0],[72,"2027-08-01",1,5,"The 70/20/10 Rule: Budgeting on a Lower Income",0],[73,"2027-08-04",1,5,"The 60/20/20 Rule: When 50/30/20 Doesn't Fit",0],[74,"2027-08-07",1,5,"The 80/20 Rule for Money: The 20% of Habits That Drive 80% of Results",0],[75,"2027-08-10",1,5,"Rule of 100 (or 120 minus Age): How Much to Put in Equity",0],[76,"2027-08-13",1,5,"Rule of 70: How Fast Does Inflation Halve Your Money?",0],[77,"2027-08-16",1,5,"The 28/36 Rule: How Much House Can You Afford?",0],[78,"2027-08-19",1,5,"The 20/4/10 Rule: How Much Car Can You Afford?",0],[79,"2027-08-22",1,5,"The 1% Rule for Rental Property",0],[80,"2027-08-25",1,5,"The 50% Rule for Rental Expenses",0],[81,"2027-08-28",1,5,"The 5% Rule: Rent vs Buy in One Formula",0],[82,"2027-08-31",1,5,"The 6-Month Rule: Sizing Your Emergency Fund",0],[83,"2027-09-03",1,5,"The 10% Rule: Why You Should Save at Least a Tenth",0],[84,"2027-09-06",1,5,"The 30-Day Rule: Beat Impulse Buying",0],[85,"2027-09-09",1,1,"Insurance Renewal Season Checklist",1],[86,"2027-09-12",1,5,"Flat vs Reducing Interest Rate: Why Your Loan Costs More Than It Looks",0],[87,"2027-09-15",1,5,"The 10-5-3 Rule: What Returns Can You Expect From Each Asset?",0],[88,"2027-09-18",1,5,"The 15-15-15 Rule: Turn 15,000 a Month Into 1 Crore",0],[89,"2027-09-21",1,5,"The 8-4-3 Rule of Compounding",0],[90,"2027-09-24",1,5,"The 30% Rule: How Much Rent Is Too Much?",0],[91,"2027-09-27",1,5,"The 10x Income Rule: How Much Life Cover Do You Need?",0],[92,"2027-09-30",1,5,"Rule of Thumb for Net Worth by Age",0],[93,"2027-10-03",1,6,"Types of Bank Accounts: Savings, Salary, Current and Zero-Balance",0],[94,"2027-10-06",1,6,"How to Choose the Best Bank Account",0],[95,"2027-10-09",1,6,"Savings Account Interest: How It's Calculated and Taxed",0],[96,"2027-10-12",1,1,"Festive Season Spending: Sales, Offers and Traps",1],[97,"2027-10-15",1,6,"Sweep-In FDs: Make Idle Cash Earn More",0],[98,"2027-10-18",1,6,"FD Ladder Strategy: Higher Returns Without Locking Everything",0],[99,"2027-10-21",1,6,"Recurring Deposits vs SIP: Which Suits Your Goal?",0],[100,"2027-10-24",1,6,"Small Finance Banks vs Large Banks: Are Higher Rates Safe?",0],[101,"2027-10-27",1,1,"Diwali and Muhurat Trading: Tradition vs Reality",1],[102,"2027-10-30",1,6,"Deposit Insurance Explained: How Much of Your Bank Money Is Protected?",0],[103,"2027-11-02",1,6,"UPI Explained: How It Works and How to Use It Safely",0],[104,"2027-11-05",1,6,"Net Banking Safety: 12 Habits That Protect Your Account",0],[105,"2027-11-08",1,6,"Hidden Bank Charges and How to Avoid Them",0],[106,"2027-11-11",1,6,"Joint Accounts: Pros, Cons and Rules for Couples",0],[107,"2027-11-14",1,6,"Minimum Balance Penalties: How to Avoid Them",0],[108,"2027-11-17",1,6,"The Bucket Method: Use Multiple Bank Accounts for Budgeting",0],[109,"2027-11-20",1,6,"Cheque, NEFT, RTGS and IMPS: Which to Use When",0],[110,"2027-11-23",1,6,"Digital Wallets and Prepaid Cards: Convenience vs Risk",0],[111,"2027-11-26",1,6,"How to Read Your Bank Statement Like a Pro",0],[112,"2027-11-29",1,6,"Cashback, Reward Points and Offers: Real Savings or Spending Traps?",0],[113,"2027-12-02",1,6,"How to Send and Receive Money Abroad Cheaply",0],[114,"2027-12-05",1,6,"Dormant Accounts and Unclaimed Money: How to Recover Yours",0],[115,"2027-12-08",1,7,"Credit Cards Explained: How They Really Work",0],[116,"2027-12-11",1,7,"How to Choose the Right Credit Card",0],[117,"2027-12-14",1,7,"Credit Card Billing Cycle, Due Date and Grace Period",0],[118,"2027-12-17",1,7,"The Minimum Due Trap: Why Paying the Minimum Costs a Fortune",0],[119,"2027-12-20",1,1,"Best and Worst Asset Classes of the Year: Annual Review",1],[120,"2027-12-23",1,7,"Credit Limit and Utilization: The 30% Guideline",0],[121,"2027-12-26",1,7,"Travel, Cashback and Lifetime-Free Cards Compared",0],[122,"2027-12-29",1,7,"Credit Card Rewards: How to Maximize Without Overspending",0],[123,"2028-01-01",2,7,"EMI on Credit Card: Smart Move or Expensive Mistake?",0],[124,"2028-01-04",2,7,"How to Read Your Credit Report: CIBIL, Experian and Equifax",0],[125,"2028-01-07",2,7,"10 Mistakes That Hurt Your Credit Score",0],[126,"2028-01-10",2,7,"How to Fix Errors in Your Credit Report",0],[127,"2028-01-13",2,7,"Credit Score for Students and Freshers: Start Here",0],[128,"2028-01-16",2,7,"Secured Credit Cards and Credit Builder Loans",0],[129,"2028-01-19",2,7,"Should You Close an Old Credit Card?",0],[130,"2028-01-22",2,7,"Credit Card Fraud: What to Do in the First 24 Hours",0],[131,"2028-01-25",2,8,"Why Smart People Make Bad Money Decisions",0],[132,"2028-01-28",2,8,"Behavioral Biases That Hurt Your Wealth",0],[133,"2028-01-31",2,8,"FOMO Investing: How to Avoid It",0],[134,"2028-02-03",2,8,"Needs, Wants and Social Pressure",0],[135,"2028-02-06",2,8,"How to Build Good Money Habits",0],[136,"2028-02-09",2,8,"Rich vs Wealthy: What's the Difference?",0],[137,"2028-02-12",2,8,"How to Set SMART Financial Goals",0],[138,"2028-02-15",2,8,"Financial Independence vs Financial Freedom",0],[139,"2028-02-18",2,8,"Why Net Worth Matters More Than Income",0],[140,"2028-02-21",2,8,"How to Stop Comparing Your Finances With Others",0],[141,"2028-02-24",2,9,"Can I Afford This Car? A Simple Test",0],[142,"2028-02-27",2,9,"New Car vs Used Car: Which Saves More?",0],[143,"2028-03-01",2,9,"Buy vs Lease vs Subscribe: Getting a Car",0],[144,"2028-03-04",2,9,"The True Cost of Owning a Car",0],[145,"2028-03-07",2,9,"Car Loan: Down Payment, Tenure and EMI Explained",0],[146,"2028-03-10",2,9,"Can I Afford This House? The Complete Checklist",0],[147,"2028-03-13",2,9,"How Much Home Loan Can You Get?",0],[148,"2028-03-16",2,9,"How Much Down Payment Do You Need for a House?",0],[149,"2028-03-19",2,9,"Hidden Costs of Buying a House",0],[150,"2028-03-22",2,9,"Can I Afford an iPhone on EMI?",0],[151,"2028-03-25",2,9,"Can I Afford to Quit My Job?",0],[152,"2028-03-28",2,9,"Can I Afford to Have a Child?",0],[153,"2028-03-31",2,9,"Can I Afford to Get Married?",0],[154,"2028-04-02",2,9,"Can I Afford to Study Abroad?",0],[155,"2028-04-05",2,9,"Can I Afford to Retire Early?",0],[156,"2028-04-08",2,9,"Can I Afford a Career Break?",0],[157,"2028-04-11",2,9,"Can I Afford a Vacation This Year?",0],[158,"2028-04-14",2,9,"Can I Afford to Support My Parents?",0],[159,"2028-04-17",2,9,"Can I Afford a Bigger Lifestyle After a Raise?",0],[160,"2028-04-20",2,9,"Can I Afford a Second Home or Investment Property?",0],[161,"2028-04-23",2,9,"Can I Afford Private School for My Kids?",0],[162,"2028-04-26",2,9,"Can I Afford a Luxury Purchase? A 3-Question Test",0],[163,"2028-04-29",2,9,"Cost Per Use: Is That Expensive Thing Really Worth It?",0],[164,"2028-05-02",2,9,"Opportunity Cost: What That Purchase Really Costs You",0],[165,"2028-05-05",2,9,"How to Say No to Spending Without Guilt",0],[166,"2028-05-08",2,10,"Home Loan Step by Step: From Application to Disbursement",0],[167,"2028-05-11",2,10,"Home Loan Eligibility: What Banks Actually Check",0],[168,"2028-05-14",2,10,"Choosing a Home Loan Tenure: 15, 20 or 30 Years?",0],[169,"2028-05-17",2,10,"Part-Prepayment vs Longer Tenure: Which Saves More?",0],[170,"2028-05-20",2,10,"Education Loan Guide: Rates, Tax Benefit and Repayment",0],[171,"2028-05-23",2,10,"Gold Loan: When It Makes Sense and When It Doesn't",0],[172,"2028-05-26",2,10,"Loan Against Property and Loan Against Securities Explained",0],[173,"2028-05-29",2,10,"Two-Wheeler and Car Loan Tricks Dealers Don't Tell You",0],[174,"2028-06-01",2,10,"Personal Loan vs Credit Card vs Overdraft: Cheapest Way to Borrow",0],[175,"2028-06-04",2,10,"Processing Fees, Foreclosure and Other Hidden Loan Charges",0],[176,"2028-06-07",2,10,"Moratorium and Loan Restructuring: What You Need to Know",0],[177,"2028-06-10",2,10,"Loan Against Mutual Funds: Borrow Without Selling",0],[178,"2028-06-13",2,10,"Peer-to-Peer Lending: Risks and Rewards",0],[179,"2028-06-16",2,10,"How to Close a Loan Properly: Documents and NOC",0],[180,"2028-06-19",2,10,"Loan Insurance: Is It Worth Buying?",0],[181,"2028-06-22",2,11,"Rent vs Buy: How to Decide With Numbers",0],[182,"2028-06-25",2,11,"Price-to-Rent Ratio: Is Your City Better for Renting?",0],[183,"2028-06-28",2,11,"Break-Even Point: How Long Before Buying Beats Renting?",0],[184,"2028-07-01",2,11,"Rent and Invest the Difference: Does It Win?",0],[185,"2028-07-04",2,11,"When Renting Is the Smarter Choice",0],[186,"2028-07-07",2,11,"When Buying a House Makes Sense",0],[187,"2028-07-10",2,11,"Rental Yield: Is Your Property Earning Enough?",0],[188,"2028-07-13",2,11,"Home Loan Tax Benefits Explained",0],[189,"2028-07-16",2,11,"Home Loan vs Rent Plus SIP: A Side-by-Side Comparison",0],[190,"2028-07-19",2,11,"How to Choose Between Two Homes",0],[191,"2028-07-22",2,11,"Ready-to-Move vs Under-Construction Property",0],[192,"2028-07-25",2,11,"Is Real Estate Still a Good Investment?",0],[193,"2028-07-28",2,11,"REITs: Invest in Real Estate Without Buying a House",0],[194,"2028-07-31",2,11,"How to Pay Off Your Home Loan Faster",0],[195,"2028-08-03",2,11,"Home Loan Balance Transfer: Is It Worth It?",0],[196,"2028-08-06",2,12,"How to Check a Property Before Buying: Legal Documents Checklist",0],[197,"2028-08-09",2,12,"RERA Explained: How It Protects Home Buyers",0],[198,"2028-08-12",2,12,"Stamp Duty and Registration: Costs by State Explained",0],[199,"2028-08-15",2,12,"Carpet, Built-Up and Super Built-Up Area: Don't Get Cheated",0],[200,"2028-08-18",2,12,"Builder Flat vs Resale Flat: Pros and Cons",0],[201,"2028-08-21",2,12,"How to Negotiate a Property Price",0],[202,"2028-08-24",2,12,"Joint Home Loan With a Spouse: Tax and Ownership Benefits",0],[203,"2028-08-27",2,12,"Property in a Wife's Name: What Really Changes?",0],[204,"2028-08-30",2,12,"Land vs Flat vs Villa as an Investment",0],[205,"2028-09-02",2,12,"Plot Purchase Mistakes That Cost Lakhs",0],[206,"2028-09-05",2,12,"Rental Agreement Essentials: What to Check Before Signing",0],[207,"2028-09-08",2,12,"How to Become a Landlord: Costs, Taxes and Risks",0],[208,"2028-09-11",2,12,"Rental Income Tax: What You Must Report",0],[209,"2028-09-14",2,12,"Renovation vs Moving: Which Gives Better Value?",0],[210,"2028-09-17",2,12,"Property Prices and Interest Rates: How They Connect",0],[211,"2028-09-20",2,12,"Fractional Ownership and Real Estate Crowdfunding Explained",0],[212,"2028-09-23",2,12,"Commercial vs Residential Property Investment",0],[213,"2028-09-26",2,12,"Maintenance, Society Charges and Property Tax: The Ongoing Costs",0],[214,"2028-09-29",2,12,"Reverse Mortgage: A Retirement Option or a Trap?",0],[215,"2028-10-02",2,12,"How to Sell Your House: Pricing, Taxes and Timing",0],[216,"2028-10-05",2,13,"Investing for Beginners: Where to Start",0],[217,"2028-10-08",2,13,"Saving vs Investing: What's the Difference?",0],[218,"2028-10-11",2,13,"The Power of Compounding Explained Simply",0],[219,"2028-10-14",2,13,"Inflation: Why Idle Money Loses Value",0],[220,"2028-10-17",2,13,"Risk vs Return: How Much Risk Should You Take?",0],[221,"2028-10-20",2,13,"How to Find Your Risk Appetite",0],[222,"2028-10-23",2,13,"Asset Allocation: The Most Important Investing Decision",0],[223,"2028-10-26",2,13,"Diversification: Why Not to Put All Eggs in One Basket",0],[224,"2028-10-29",2,13,"Rebalancing Your Portfolio: When and How",0],[225,"2028-11-01",2,13,"Time Horizon: Matching Investments to Goals",0],[226,"2028-11-04",2,13,"Goal-Based Investing: A Step-by-Step Plan",0],[227,"2028-11-07",2,13,"How to Invest Your First 10,000",0],[228,"2028-11-10",2,13,"Lump Sum vs SIP: Which Is Better?",0],[229,"2028-11-13",2,13,"Rupee Cost Averaging Explained",0],[230,"2028-11-16",2,13,"Real Return vs Nominal Return",0],[231,"2028-11-19",2,13,"CAGR vs XIRR vs Absolute Return",0],[232,"2028-11-22",2,13,"How to Read Your Investment Statement",0],[233,"2028-11-25",2,13,"How Fees and Expense Ratios Eat Your Returns",0],[234,"2028-11-28",2,13,"Market Crash: What to Do and What to Avoid",0],[235,"2028-12-01",2,13,"Investing in Your 20s, 30s, 40s and 50s",0],[236,"2028-12-04",2,14,"Low Risk and High Return: The Reality Check",0],[237,"2028-12-07",2,14,"Is There Such a Thing as a Risk-Free Return?",0],[238,"2028-12-10",2,14,"Best Low-Risk Investments Compared",0],[239,"2028-12-13",2,14,"Fixed Deposits: Are They Still Worth It?",0],[240,"2028-12-16",2,14,"PPF: Safe, Tax-Free and Long-Term",0],[241,"2028-12-19",2,14,"Government Bonds and T-Bills Explained",0],[242,"2028-12-22",2,14,"Debt Mutual Funds for Conservative Investors",0],[243,"2028-12-25",2,14,"Liquid Funds: Better Than a Savings Account?",0],[244,"2028-12-28",2,14,"Gold: Physical vs ETF vs Sovereign Bonds",0],[245,"2028-12-31",2,14,"Balanced Advantage and Hybrid Funds Explained",0],[246,"2029-01-03",3,14,"Arbitrage Funds: Low Risk, Tax-Efficient Returns",0],[247,"2029-01-06",3,14,"Corporate Bonds and Company FDs: Hidden Risks",0],[248,"2029-01-09",3,14,"Capital Protection: How to Protect What You Already Have",0],[249,"2029-01-12",3,14,"How to Spot Investments Promising Guaranteed High Returns",0],[250,"2029-01-15",3,14,"Build a Conservative Portfolio Step by Step",0],[251,"2029-01-18",3,15,"How Much Life Insurance Do You Really Need?",0],[252,"2029-01-21",3,15,"Term Insurance vs Endowment vs ULIP",0],[253,"2029-01-24",3,15,"Health Insurance: How Much Cover Is Enough?",0],[254,"2029-01-27",3,15,"Family Floater vs Individual Health Plans",0],[255,"2029-01-30",3,15,"Super Top-Up Health Insurance Explained",0],[256,"2029-02-02",3,15,"Critical Illness and Accident Cover: Do You Need Them?",0],[257,"2029-02-05",3,15,"Car and Bike Insurance: What to Check Before Renewing",0],[258,"2029-02-08",3,15,"Home Insurance: What's Covered and What's Not",0],[259,"2029-02-11",3,15,"Insurance Is Not Investment: Why Mixing Them Costs You",0],[260,"2029-02-14",3,15,"How to Avoid Insurance Mis-Selling",0],[261,"2029-02-17",3,16,"How to Read a Term Insurance Policy: Exclusions and Claims",0],[262,"2029-02-20",3,16,"Claim Settlement Ratio: What It Really Tells You",0],[263,"2029-02-23",3,16,"Riders: Which Add-Ons Are Worth Buying?",0],[264,"2029-02-26",3,16,"Waiting Periods, Co-Pay and Room Rent Limits in Health Insurance",0],[265,"2029-03-01",3,16,"Portability: How to Switch Health Insurance Without Losing Benefits",0],[266,"2029-03-04",3,16,"How to Claim Health Insurance: Cashless vs Reimbursement",0],[267,"2029-03-07",3,16,"Parents' Health Insurance: What to Check",0],[268,"2029-03-10",3,16,"Personal Accident and Disability Cover for the Self-Employed",0],[269,"2029-03-13",3,16,"Travel Insurance: When It's Worth It",0],[270,"2029-03-16",3,16,"Insurance for Gig Workers and Freelancers",0],[271,"2029-03-19",3,17,"Tax Planning Basics for Salaried People",0],[272,"2029-03-22",3,17,"Old vs New Tax Regime: Which Should You Choose?",0],[273,"2029-03-25",3,17,"Section 80C and Beyond: Deductions Explained",0],[274,"2029-03-28",3,17,"Capital Gains Tax on Stocks, Funds and Property",0],[275,"2029-03-31",3,17,"How to Reduce Your Tax Legally",0],[276,"2029-04-03",3,17,"HRA and Home Loan: Claiming Both",0],[277,"2029-04-06",3,17,"Tax on FD, Savings and Interest Income",0],[278,"2029-04-09",3,17,"Tax Filing Checklist: Documents You Need",0],[279,"2029-04-12",3,17,"Tax Planning for Freelancers and Business Owners",0],[280,"2029-04-15",3,17,"Common Tax Mistakes and How to Avoid Them",0],[281,"2029-04-18",3,18,"Income Tax Slabs Explained: How Tax Is Actually Calculated",0],[282,"2029-04-21",3,18,"Advance Tax and TDS: What They Are and When to Pay",0],[283,"2029-04-24",3,18,"How to Read Form 16, Form 26AS and AIS",0],[284,"2029-04-27",3,18,"How to File Your ITR Online Step by Step",0],[285,"2029-04-30",3,18,"ITR Forms Explained: Which One Should You File?",0],[286,"2029-05-03",3,18,"Tax-Saving Options Compared: ELSS, PPF, NPS, NSC and FD",0],[287,"2029-05-06",3,18,"Tax on Salary Components: HRA, LTA and Allowances",0],[288,"2029-05-09",3,18,"Tax on Rental Income and Home Loan Interest",0],[289,"2029-05-12",3,18,"Tax-Loss and Gain Harvesting: Reduce Capital Gains Legally",0],[290,"2029-05-15",3,18,"Tax on Crypto, Gold and Foreign Investments",0],[291,"2029-05-18",3,18,"Gift Tax and Inheritance Rules: What's Taxable?",0],[292,"2029-05-21",3,18,"Presumptive Taxation for Small Businesses and Freelancers",0],[293,"2029-05-24",3,18,"How to Respond to an Income Tax Notice",0],[294,"2029-05-27",3,18,"How to Claim a Tax Refund and Track Its Status",0],[295,"2029-05-30",3,18,"Tax Planning Calendar: What to Do in Every Month",0],[296,"2029-06-02",3,19,"How to Increase Your Income: 10 Practical Ways",0],[297,"2029-06-05",3,19,"How to Negotiate a Higher Salary",0],[298,"2029-06-08",3,19,"Side Income Ideas for Working Professionals",0],[299,"2029-06-11",3,19,"Freelancer Finances: Taxes, Invoices and Savings",0],[300,"2029-06-14",3,19,"Investing in Skills: The Best ROI You'll Get",0],[301,"2029-06-17",3,19,"How to Plan Your Money After a Job Loss",0],[302,"2029-06-20",3,19,"How to Manage a Windfall: Bonus, Inheritance, Gift",0],[303,"2029-06-23",3,19,"Understanding Your Salary Slip: CTC vs In-Hand",0],[304,"2029-06-26",3,19,"How to Handle Money in Your First Job",0],[305,"2029-06-29",3,19,"Managing Finances When You Switch Careers",0],[306,"2029-07-02",3,20,"Business vs Personal Finances: Why You Must Separate Them",0],[307,"2029-07-04",3,20,"How to Start a Side Hustle With Little Money",0],[308,"2029-07-07",3,20,"Freelance Pricing: How to Charge What You're Worth",0],[309,"2029-07-10",3,20,"GST Basics for Small Businesses and Freelancers",0],[310,"2029-07-13",3,20,"Business Bank Accounts and Payment Gateways Explained",0],[311,"2029-07-16",3,20,"Cash Flow Management for Small Businesses",0],[312,"2029-07-19",3,20,"Business Loans for Beginners: MUDRA, CGTMSE and More",0],[313,"2029-07-22",3,20,"How to Pay Yourself From Your Own Business",0],[314,"2029-07-25",3,20,"Profit Margin vs Markup: Know Your Real Numbers",0],[315,"2029-07-28",3,20,"Break-Even Analysis: How Many Sales Do You Need?",0],[316,"2029-07-31",3,20,"Business Insurance for Small Shops and Startups",0],[317,"2029-08-03",3,20,"How to Value a Small Business Before Buying One",0],[318,"2029-08-06",3,20,"Dividend vs Salary for Company Owners",0],[319,"2029-08-09",3,20,"Content Creator Finances: Income, Taxes and Savings",0],[320,"2029-08-12",3,20,"Franchise Investing: Costs, Risks and Returns",0],[321,"2029-08-15",3,21,"Money Lessons for Your 20s",0],[322,"2029-08-18",3,21,"Money Lessons for Your 30s",0],[323,"2029-08-21",3,21,"Money Lessons for Your 40s",0],[324,"2029-08-24",3,21,"How to Teach Kids About Money",0],[325,"2029-08-27",3,21,"Saving for Your Child's Education",0],[326,"2029-08-30",3,21,"Financial Planning for Newlyweds",0],[327,"2029-09-02",3,21,"Talking About Money With Your Partner",0],[328,"2029-09-05",3,21,"Financial Planning for Single Parents",0],[329,"2029-09-08",3,21,"Supporting Your Parents Without Hurting Your Own Goals",0],[330,"2029-09-11",3,21,"Planning Finances for a Baby: The First Year",0],[331,"2029-09-14",3,22,"Financial Planning for Women: Independence and Security",0],[332,"2029-09-17",3,22,"Money Tips for Students and College Life",0],[333,"2029-09-20",3,22,"First Salary Checklist: What to Do With Your First 50,000",0],[334,"2029-09-23",3,22,"Personal Finance for NRIs: Accounts, Taxes and Investing",0],[335,"2029-09-26",3,22,"Money Planning for Gig Workers and Delivery Partners",0],[336,"2029-09-29",3,22,"Financial Planning for Government Employees",0],[337,"2029-10-02",3,22,"Money After Divorce or Separation",0],[338,"2029-10-05",3,22,"Managing Money in Joint Families",0],[339,"2029-10-08",3,22,"Financial Planning for a Medical Emergency",0],[340,"2029-10-11",3,22,"Money Plan for a Dependent Parent or Special-Needs Child",0],[341,"2029-10-14",3,22,"Financial Planning for Single Professionals",0],[342,"2029-10-17",3,22,"Moving Cities or Countries: A Money Checklist",0],[343,"2029-10-20",3,22,"How to Rebuild Your Finances After a Business Failure",0],[344,"2029-10-23",3,22,"The Real Cost of Owning a Pet: Budget and Insurance",0],[345,"2029-10-26",3,22,"How to Budget for Festivals and Gifting Without Debt",0],[346,"2029-10-29",3,23,"Money Lessons for Your 50s",0],[347,"2029-11-01",3,23,"Loss Aversion: Why Losses Hurt Twice as Much as Gains",0],[348,"2029-11-04",3,23,"Overconfidence: Why Beginner's Luck Becomes Expensive",0],[349,"2029-11-07",3,23,"Dopamine and Trading: How Apps Keep You Hooked",0],[350,"2029-11-10",3,23,"Delayed Gratification: The Skill Behind Every Wealthy Person",0],[351,"2029-11-13",3,23,"Money Scripts: The Beliefs That Control Your Finances",0],[352,"2029-11-16",3,23,"Decision Fatigue and Money: Automate Your Choices",0],[353,"2029-11-19",3,23,"How to Handle Financial Stress and Money Anxiety",0],[354,"2029-11-22",3,23,"Your First Money Review: A 7-Day Reset Plan",0],[355,"2029-11-25",3,23,"A Weekly Money Routine: 20 Minutes That Changes Everything",0],[356,"2029-11-28",3,24,"Mutual Funds Explained in 5 Minutes",0],[357,"2029-12-01",3,24,"How to Start a SIP",0],[358,"2029-12-04",3,24,"How Much SIP Do You Need for Your Goal?",0],[359,"2029-12-07",3,24,"Index Funds vs Actively Managed Funds",0],[360,"2029-12-10",3,24,"ETFs Explained for Beginners",0],[361,"2029-12-13",3,24,"Direct vs Regular Mutual Funds",0],[362,"2029-12-16",3,24,"ELSS Funds: Save Tax and Build Wealth",0],[363,"2029-12-19",3,24,"Large Cap, Mid Cap, Small Cap: What's the Difference?",0],[364,"2029-12-22",3,24,"How to Pick a Good Mutual Fund",0],[365,"2029-12-25",3,24,"How to Buy Your First Stock",0],[366,"2029-12-28",3,24,"How to Read a Company's Financial Statements",0],[367,"2029-12-31",3,24,"PE Ratio, ROE and Other Metrics Made Simple",0],[368,"2030-01-03",4,24,"Dividend Investing: Build Passive Income",0],[369,"2030-01-06",4,24,"Value vs Growth Investing",0],[370,"2030-01-09",4,24,"Stock Market Myths Beginners Believe",0],[371,"2030-01-12",4,24,"Why Most Day Traders Lose Money",0],[372,"2030-01-15",4,24,"Cryptocurrency: Risks, Rewards and How Much to Allocate",0],[373,"2030-01-18",4,24,"Gold, Silver or Crypto: Which Deserves a Place in Your Portfolio?",0],[374,"2030-01-21",4,24,"International Investing: Diversify Beyond Your Country",0],[375,"2030-01-24",4,24,"How to Build a Simple 3-Fund Portfolio",0],[376,"2030-01-27",4,25,"How to Read a Mutual Fund Factsheet",0],[377,"2030-01-30",4,25,"NAV Explained: Why a Low NAV Isn't Cheap",0],[378,"2030-02-02",4,25,"Expense Ratio, Exit Load and Hidden Costs in Mutual Funds",0],[379,"2030-02-05",4,25,"Flexi Cap vs Multi Cap vs Large Cap Funds",0],[380,"2030-02-08",4,25,"Mid Cap and Small Cap Funds: Higher Returns, Higher Pain",0],[381,"2030-02-11",4,25,"Sectoral and Thematic Funds: Should You Chase the Trend?",0],[382,"2030-02-14",4,25,"Hybrid Funds: Aggressive, Conservative and Balanced Compared",0],[383,"2030-02-17",4,25,"Index Funds: Nifty 50, Next 50 and Midcap Index Compared",0],[384,"2030-02-20",4,25,"Factor Funds: Momentum, Quality and Low Volatility Explained",0],[385,"2030-02-23",4,25,"SWP: How to Create Monthly Income From Mutual Funds",0],[386,"2030-02-26",4,25,"STP: Move Money From Debt to Equity Safely",0],[387,"2030-03-01",4,25,"Mutual Fund Taxation: Equity, Debt and Hybrid Explained",0],[388,"2030-03-04",4,25,"NFO: Should You Invest in a New Fund Offer?",0],[389,"2030-03-07",4,25,"Fund of Funds and International Mutual Funds Explained",0],[390,"2030-03-10",4,25,"How Many Mutual Funds Should You Own?",0],[391,"2030-03-13",4,25,"Portfolio Overlap: Why Five Funds May Be the Same Fund",0],[392,"2030-03-16",4,25,"When to Sell a Mutual Fund: 7 Valid Reasons",0],[393,"2030-03-19",4,25,"SIP in a Falling Market: Pause, Stop or Step Up?",0],[394,"2030-03-22",4,25,"Mutual Fund Mistakes Beginners Make",0],[395,"2030-03-25",4,25,"How to Build a Mutual Fund Portfolio for Each Goal",0],[396,"2030-03-28",4,26,"How to Read a Balance Sheet in 10 Minutes",0],[397,"2030-03-31",4,26,"Profit and Loss Statement Explained Simply",0],[398,"2030-04-03",4,26,"Cash Flow Statement: Where Real Profit Hides",0],[399,"2030-04-06",4,26,"Debt-to-Equity, Interest Coverage and Other Safety Ratios",0],[400,"2030-04-09",4,26,"ROCE and ROE: Which Return Ratio Matters More?",0],[401,"2030-04-12",4,26,"Economic Moats: What Makes a Company Last 20 Years?",0],[402,"2030-04-15",4,26,"How to Value a Stock: PE, PB, EV/EBITDA and DCF",0],[403,"2030-04-18",4,26,"Price vs Value: What Does Intrinsic Value Really Mean?",0],[404,"2030-04-21",4,26,"Promoter Holding and Pledging: Why They Matter",0],[405,"2030-04-24",4,26,"How to Read an Annual Report",0],[406,"2030-04-27",4,26,"Quarterly Results: What to Check in 10 Minutes",0],[407,"2030-04-30",4,26,"How to Use Stock Screeners",0],[408,"2030-05-03",4,26,"Analyzing Banking Stocks: NIM, NPA and CASA Explained",0],[409,"2030-05-06",4,26,"Analyzing IT, FMCG and Pharma Stocks: Sector Differences",0],[410,"2030-05-09",4,26,"Small Cap Stocks: How to Avoid Value Traps",0],[411,"2030-05-12",4,26,"Penny Stocks: Opportunity or Gamble?",0],[412,"2030-05-15",4,26,"How to Build a Watchlist and a Research Process",0],[413,"2030-05-18",4,26,"How Many Stocks Should You Own?",0],[414,"2030-05-21",4,26,"When to Sell a Stock: A Clear Framework",0],[415,"2030-05-24",4,26,"Quality Investing: Buy Great Businesses at Fair Prices",0],[416,"2030-05-27",4,27,"How the Stock Market Works: Exchanges, Brokers and Depositories",0],[417,"2030-05-30",4,27,"NSE vs BSE vs NYSE vs NASDAQ: How Stock Exchanges Differ",0],[418,"2030-06-02",4,27,"Who Regulates the Market? SEBI, RBI and Investor Protection",0],[419,"2030-06-05",4,27,"Demat and Trading Accounts: How to Open and Choose One",0],[420,"2030-06-08",4,27,"Primary vs Secondary Market Explained",0],[421,"2030-06-11",4,27,"Market Indices Explained: Nifty, Sensex, S&P 500",0],[422,"2030-06-14",4,27,"Bull vs Bear Markets: Cycles and What to Do in Each",0],[423,"2030-06-17",4,27,"How Stock Prices Move: Demand, Supply and Order Types",0],[424,"2030-06-20",4,28,"IPOs Explained: How to Apply and Should You Invest?",0],[425,"2030-06-23",4,28,"Stock Splits, Bonus Issues and Buybacks Explained",0],[426,"2030-06-26",4,28,"Fundamental Analysis: A 7-Step Stock Checklist",0],[427,"2030-06-29",4,28,"Technical Analysis for Beginners: Charts, Support and Resistance",0],[428,"2030-07-02",4,28,"Candlestick Patterns Every Beginner Should Know",0],[429,"2030-07-05",4,28,"Moving Averages, RSI and MACD Made Simple",0],[430,"2030-07-08",4,28,"Swing Trading vs Positional Trading vs Long-Term Investing",0],[431,"2030-07-11",4,29,"Chart Patterns: Head and Shoulders, Triangles and Flags",0],[432,"2030-07-14",4,29,"Volume Analysis: What Volume Tells You About a Move",0],[433,"2030-07-17",4,29,"Bollinger Bands, ATR and Volatility Indicators",0],[434,"2030-07-20",4,29,"Fibonacci Retracement: Useful Tool or Myth?",0],[435,"2030-07-23",4,29,"Multi-Timeframe Analysis: See the Bigger Picture",0],[436,"2030-07-26",4,29,"Breakouts and Fake Breakouts: How to Tell the Difference",0],[437,"2030-07-29",4,29,"Backtesting a Trading Strategy Step by Step",0],[438,"2030-08-01",4,29,"Building a Trading Plan: Entry, Exit and Risk",0],[439,"2030-08-04",4,29,"Risk-Reward Ratio and Win Rate: The Math of Trading",0],[440,"2030-08-07",4,29,"Trading Journal: Why Pros Track Every Trade",0],[441,"2030-08-10",4,29,"Revenge Trading, FOMO and Overtrading: Psychology Traps",0],[442,"2030-08-13",4,29,"Intraday Trading for Beginners: Rules and Reality",0],[443,"2030-08-16",4,29,"Algo Trading and Auto-Trading Platforms: What Retail Traders Should Know",0],[444,"2030-08-19",4,29,"How Institutions Move Prices: Order Flow for Beginners",0],[445,"2030-08-22",4,29,"How Much Capital Do You Need to Start Trading?",0],[446,"2030-08-25",4,30,"Derivatives Explained: Why They Exist",0],[447,"2030-08-28",4,30,"Futures Explained: Lot Size, Margin and Expiry",0],[448,"2030-08-31",4,30,"How Futures Pricing and Rollover Work",0],[449,"2030-09-03",4,30,"Hedging With Futures: Protect Your Portfolio",0],[450,"2030-09-06",4,30,"Index Futures vs Stock Futures",0],[451,"2030-09-09",4,31,"Options Explained: Calls and Puts in Plain English",0],[452,"2030-09-12",4,31,"Option Greeks: Delta, Theta, Vega and Gamma Simplified",0],[453,"2030-09-15",4,31,"Option Buying vs Option Selling: Who Really Wins?",0],[454,"2030-09-18",4,31,"Covered Calls and Protective Puts: Beginner-Safe Strategies",0],[455,"2030-09-21",4,31,"Why Most Option Traders Lose Money",0],[456,"2030-09-24",4,32,"Futures Margin: SPAN, Exposure and Mark-to-Market Explained",0],[457,"2030-09-27",4,32,"Open Interest and Price: How to Read the Combination",0],[458,"2030-09-30",4,32,"Option Chain: How to Read It Step by Step",0],[459,"2030-10-02",4,32,"Implied Volatility and India VIX Explained",0],[460,"2030-10-05",4,32,"Put-Call Ratio: Does It Predict the Market?",0],[461,"2030-10-08",4,32,"Bull Call Spread and Bear Put Spread Explained",0],[462,"2030-10-11",4,32,"Straddle: Long and Short Explained",0],[463,"2030-10-14",4,32,"Strangle and Iron Condor Explained",0],[464,"2030-10-17",4,32,"Cash-Secured Puts and the Wheel Strategy",0],[465,"2030-10-20",4,32,"Theta Decay: How Time Kills Option Buyers",0],[466,"2030-10-23",4,32,"Expiry Day Trading: Opportunity or Casino?",0],[467,"2030-10-26",4,32,"Hedging a Stock Portfolio With Index Options",0],[468,"2030-10-29",4,32,"Why Option Sellers Need Large Margin and Strict Risk Rules",0],[469,"2030-11-01",4,32,"Lot Size Changes and SEBI Rules for F&O Traders",0],[470,"2030-11-04",4,32,"How to Practice Options With Paper Trading",0],[471,"2030-11-07",4,32,"Futures vs Options: Which Is Better for You?",0],[472,"2030-11-10",4,32,"Commodity Futures: How Gold, Crude and Silver Contracts Work",0],[473,"2030-11-13",4,32,"Cash-Futures Arbitrage: How It Really Works",0],[474,"2030-11-16",4,32,"Stock Options vs Index Options: Key Differences",0],[475,"2030-11-19",4,32,"What SEBI Studies Say About Retail F&O Profits and Losses",0],[476,"2030-11-22",4,33,"Currency Markets Explained: How Exchange Rates Work",0],[477,"2030-11-25",4,33,"Why the Rupee Falls: Inflation, Interest Rates and Trade",0],[478,"2030-11-28",4,33,"Currency Derivatives: USD/INR Futures and Options Basics",0],[479,"2030-12-01",4,33,"How Currency Movements Affect Your Investments",0],[480,"2030-12-04",4,34,"Bonds Explained: Coupon, Yield and Maturity",0],[481,"2030-12-07",4,34,"Bond Prices and Interest Rates: Why They Move Opposite Ways",0],[482,"2030-12-10",4,34,"Government Securities and Corporate Bonds: How to Buy Online",0],[483,"2030-12-13",4,34,"Credit Ratings: How to Judge Bond and FD Safety",0],[484,"2030-12-16",4,34,"Commodity Markets: Gold, Silver, Crude and Agri Explained",0],[485,"2030-12-19",4,34,"Mutual Funds vs Direct Stocks vs ETFs: Where Should You Invest?",0],[486,"2030-12-22",4,35,"Yield to Maturity and Duration Explained",0],[487,"2030-12-25",4,35,"Floating Rate and Inflation-Indexed Bonds Explained",0],[488,"2030-12-28",4,35,"Callable, Perpetual and AT1 Bonds: What Risks Hide in the Fine Print",0],[489,"2030-12-31",4,35,"Bond Ladder Strategy: Steady Income With Less Interest Rate Risk",0],[490,"2031-01-03",5,35,"Tax-Free Bonds, Sovereign Gold Bonds and Savings Bonds Compared",0],[491,"2031-01-06",5,35,"Inverted Yield Curve: What It Means for Your Money",0],[492,"2031-01-09",5,35,"Bond Funds vs Direct Bonds: Which Should You Pick?",0],[493,"2031-01-12",5,35,"Gold as an Investment: How It Behaves Over Decades",0],[494,"2031-01-15",5,35,"What Moves the Gold Price: Dollar, Rates and Central Banks",0],[495,"2031-01-18",5,35,"Silver as an Investment: Industrial Demand and Price Drivers",0],[496,"2031-01-21",5,35,"Forex Basics: Currency Pairs, Pips and Lots",0],[497,"2031-01-24",5,35,"The Dollar Index: Why the Dollar Moves World Markets",0],[498,"2031-01-27",5,35,"How Interest Rate Differences Move Currencies",0],[499,"2031-01-30",5,35,"Should You Hold Foreign Currency? Pros and Cons",0],[500,"2031-02-02",5,35,"Crude Oil and the Economy: Why Oil Prices Reach Your Wallet",0],[501,"2031-02-05",5,36,"Macroeconomics for Investors: GDP, Inflation and Interest Rates",0],[502,"2031-02-08",5,36,"How RBI Policy and the Repo Rate Affect Your Money",0],[503,"2031-02-11",5,36,"FII and DII: How Big Money Moves the Market",0],[504,"2031-02-14",5,36,"Position Sizing and Stop-Loss: Risk Management for Traders",0],[505,"2031-02-17",5,36,"Taxes on Trading: Intraday, F&O and Delivery Compared",0],[506,"2031-02-20",5,37,"Big Market Crashes in History: What Investors Learned",0],[507,"2031-02-23",5,37,"The 2008 Financial Crisis Explained Simply",0],[508,"2031-02-26",5,37,"The 2020 COVID Crash and Recovery: Lessons for Investors",0],[509,"2031-03-01",5,37,"The Dot-Com Bubble: How Hype Destroys Wealth",0],[510,"2031-03-04",5,37,"How Recessions Work and How to Prepare Your Money",0],[511,"2031-03-07",5,37,"Stagflation, Deflation and Hyperinflation Explained",0],[512,"2031-03-10",5,37,"GDP, CPI and WPI: Economic Numbers You Should Track",0],[513,"2031-03-13",5,37,"How Central Banks Create Money and Why It Matters",0],[514,"2031-03-16",5,37,"Interest Rate Cycles: How Cuts and Hikes Affect Each Asset",0],[515,"2031-03-19",5,37,"Trade Wars, Tariffs and Your Portfolio",0],[516,"2031-03-22",5,37,"What Moves the Sensex and Nifty Every Day?",0],[517,"2031-03-25",5,37,"How Elections Affect the Stock Market",0],[518,"2031-03-28",5,37,"Demographics and Growth: Why India's Story Matters for Investors",0],[519,"2031-03-31",5,37,"Oil Shocks, Wars and Pandemics: How Global Events Move Markets",0],[520,"2031-04-03",5,37,"Market Sentiment: Fear and Greed Explained",0],[521,"2031-04-06",5,38,"Investing in US Stocks From India: How It Works",0],[522,"2031-04-09",5,38,"LRS Limit and Taxes on Foreign Investing Explained",0],[523,"2031-04-12",5,38,"Global Index Funds: S&P 500 and Nasdaq 100 Compared",0],[524,"2031-04-15",5,38,"Emerging vs Developed Markets: Where to Invest?",0],[525,"2031-04-18",5,38,"Farmland and Agricultural Land: Rules, Returns and Risks",0],[526,"2031-04-21",5,38,"PMS vs AIF vs Mutual Funds: What's the Difference?",0],[527,"2031-04-24",5,38,"Angel Investing and Startup Investing: Risks Explained",0],[528,"2031-04-27",5,38,"Unlisted Shares and Pre-IPO Investing: What to Know",0],[529,"2031-04-30",5,38,"Art, Collectibles and Wine as Investments",0],[530,"2031-05-03",5,38,"Commodities for Beginners: Agri, Metals and Energy",0],[531,"2031-05-06",5,38,"Alternative Assets: Should They Be Part of Your Portfolio?",0],[532,"2031-05-09",5,38,"Green Bonds and ESG Investing: Does It Really Work?",0],[533,"2031-05-12",5,38,"Bitcoin vs Gold: A Fair Comparison",0],[534,"2031-05-15",5,38,"Stablecoins, DeFi and Web3: Explained Without Hype",0],[535,"2031-05-18",5,38,"Robo-Advisors and Smart Portfolios: Do They Work?",0],[536,"2031-05-21",5,38,"Sector ETFs and Thematic Investing: AI, EV and Clean Energy",0],[537,"2031-05-24",5,38,"How to Judge a New Investment Trend Before You Join",0],[538,"2031-05-27",5,38,"ESOPs and RSUs: How to Manage Employee Stock Wealth",0],[539,"2031-05-30",5,38,"Fractional Investing: Own Pieces of Expensive Stocks",0],[540,"2031-06-02",5,38,"Currency Risk in Global Investing: How the Rupee Affects Returns",0],[541,"2031-06-05",5,39,"How AI Can Help With Budgeting and Investing",0],[542,"2031-06-08",5,39,"Best Free Tools for Tracking Expenses and Investments",0],[543,"2031-06-11",5,39,"Account Aggregator and Open Banking: Who Sees Your Data?",0],[544,"2031-06-14",5,39,"CBDC and the Digital Rupee Explained",0],[545,"2031-06-17",5,39,"Fintech Lending Apps: What to Check Before You Borrow",0],[546,"2031-06-20",5,39,"How to Spot Fake Trading and Loan Apps",0],[547,"2031-06-23",5,39,"Spreadsheets for Personal Finance: Build Your Own Dashboard",0],[548,"2031-06-26",5,39,"SIP, SWP, Lump Sum and Goal Calculators: Which to Use When",0],[549,"2031-06-29",5,39,"How Stock Trading Apps Make Money",0],[550,"2031-07-02",5,39,"Using AI Chatbots for Money Questions: What to Trust and What to Check",0],[551,"2031-07-05",5,40,"Retirement Expenses: How Much Will You Actually Spend?",0],[552,"2031-07-08",5,40,"Retirement Planning in Your 20s, 30s, 40s and 50s",0],[553,"2031-07-11",5,40,"FIRE Explained: Financial Independence, Retire Early",0],[554,"2031-07-14",5,40,"Lean FIRE, Fat FIRE and Coast FIRE",0],[555,"2031-07-17",5,40,"Your FIRE Number: How to Calculate It",0],[556,"2031-07-20",5,40,"NPS vs PPF vs EPF: Which Retirement Option Wins?",0],[557,"2031-07-23",5,40,"Safe Withdrawal Rate: Beyond the 4% Rule",0],[558,"2031-07-26",5,40,"Sequence of Returns Risk Explained",0],[559,"2031-07-29",5,40,"How to Create Passive Income",0],[560,"2031-08-01",5,40,"Pension Planning for the Self-Employed",0],[561,"2031-08-04",5,40,"Retirement Corpus With Inflation Built In",0],[562,"2031-08-07",5,40,"How to Make Your Retirement Money Last",0],[563,"2031-08-10",5,40,"Annuities: Are They Worth It?",0],[564,"2031-08-13",5,40,"Healthcare Costs in Retirement",0],[565,"2031-08-16",5,40,"Started Saving Late? Here's What to Do",0],[566,"2031-08-19",5,40,"Part-Time Work and Semi-Retirement",0],[567,"2031-08-22",5,40,"Estate Planning Basics: Wills and Nominees",0],[568,"2031-08-25",5,40,"Managing Your Parents' Retirement Finances",0],[569,"2031-08-28",5,40,"Retire Abroad: Cost of Living Comparison",0],[570,"2031-08-31",5,40,"Legacy Planning: Passing Wealth to the Next Generation",0],[571,"2031-09-03",5,41,"Retirement Bucket Strategy: Cash, Income and Growth",0],[572,"2031-09-06",5,41,"Senior Citizen Savings Schemes: SCSS, PMVVY and Bank FDs",0],[573,"2031-09-09",5,41,"Reverse Planning: How to Retire in 10 Years",0],[574,"2031-09-12",5,41,"Pension vs Lump Sum: How to Choose",0],[575,"2031-09-15",5,41,"How to Plan Retirement Income From Multiple Sources",0],[576,"2031-09-18",5,41,"Asset Allocation After 60: Safety, Income and Growth",0],[577,"2031-09-21",5,41,"Family Trust and Gifting: Pass Wealth Without Disputes",0],[578,"2031-09-24",5,41,"Digital Estate Planning: Passwords, Accounts and Assets",0],[579,"2031-09-27",5,41,"Protecting Your Savings From Inflation in Retirement",0],[580,"2031-09-30",5,41,"Charity and Giving: How to Donate Smartly and Save Tax",0],[581,"2031-10-03",5,41,"Retirement Withdrawal Order: Which Account to Use First?",0],[582,"2031-10-06",5,41,"Handling Inheritance and Family Property Division",0],[583,"2031-10-09",5,41,"Long-Term Care Planning for Seniors",0],[584,"2031-10-12",5,41,"Annual Retirement Health Check: Is Your Plan on Track?",0],[585,"2031-10-15",5,41,"Downsizing Your Home in Retirement: The Money Impact",0],[586,"2031-10-18",5,42,"Top 15 Money Mistakes and How to Avoid Them",0],[587,"2031-10-21",5,42,"Common Investment Scams to Watch Out For",0],[588,"2031-10-24",5,42,"Ponzi Schemes and Get-Rich-Quick Traps",0],[589,"2031-10-27",5,42,"How to Spot a Fake Investment Advisor",0],[590,"2031-10-30",5,42,"Online Fraud: UPI, Phishing and Card Safety",0],[591,"2031-11-02",5,42,"Why You Shouldn't Take Stock Tips From Social Media",0],[592,"2031-11-05",5,42,"Credit Card Traps and Hidden Charges",0],[593,"2031-11-08",5,42,"Mistakes to Avoid When Buying Insurance",0],[594,"2031-11-11",5,42,"Co-Signing a Loan: The Risks",0],[595,"2031-11-14",5,42,"Lending Money to Friends and Family",0],[596,"2031-11-17",5,43,"Net Worth Tracker: How to Calculate and Track It",0],[597,"2031-11-20",5,43,"Financial Health Checklist: Where Do You Stand?",0],[598,"2031-11-23",5,43,"Compound Interest and SIP Calculator Guide",0],[599,"2031-11-26",5,43,"EMI, Home Loan and Affordability Calculators",0],[600,"2031-11-29",5,43,"Your Complete Personal Finance Roadmap, Step by Step",0],[601,"2031-12-02",5,44,"Monthly Salary 30,000: A Complete Money Plan",0],[602,"2031-12-05",5,44,"Monthly Salary 50,000: Budget, Savings and Investments",0],[603,"2031-12-08",5,44,"Monthly Salary 1 Lakh: How to Build Wealth Faster",0],[604,"2031-12-11",5,44,"Dual-Income Couple Money Plan: A Worked Example",0],[605,"2031-12-14",5,44,"From Zero Savings to 10 Lakh: A Step-by-Step Plan",0],[606,"2031-12-17",5,44,"From 10 Lakh to 1 Crore: A Step-by-Step Roadmap",0],[607,"2031-12-20",5,44,"Debt-Free in 3 Years: A Real Repayment Plan",0],[608,"2031-12-23",5,44,"Building a 50 Lakh Retirement Corpus: Case Study",0],[609,"2031-12-26",5,44,"Single Income, Two Kids: A Family Money Plan",0],[610,"2031-12-29",5,44,"Starting Over at 40: A Money Makeover",0]]};
+  var KEY="finance-list-done",done={};
+  try{done=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+  var list=document.getElementById("lib-list"),meta=document.getElementById("lib-meta");
+  var q=document.getElementById("lib-q"),ys=document.getElementById("lib-y"),ss=document.getElementById("lib-s"),sp=document.getElementById("lib-sp");
+  var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],DAY=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+  D.secs.forEach(function(s,i){var o=document.createElement("option");o.value=i;o.textContent=s;ss.appendChild(o)});
+  function parts(iso){var p=iso.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
+  var html="";
+  for(var y=1;y<=5;y++){
+    var its=D.items.filter(function(x){return x[2]===y});
+    html+='<details class="yr" data-y="'+y+'"'+(y===1?" open":"")+'><summary>Year '+y+' · '+(2026+y)+'<span>'+its.length+' topics</span></summary>';
+    var cm="";
+    its.forEach(function(x){
+      var d=parts(x[1]),m=d.getFullYear()+"-"+d.getMonth();
+      if(m!==cm){if(cm)html+="</ul>";html+='<p class="mo" data-m="'+m+'">'+MON[d.getMonth()]+" "+d.getFullYear()+'</p><ul class="ls">';cm=m}
+      html+='<li data-n="'+x[0]+'" data-y="'+y+'" data-s="'+x[3]+'" data-sp="'+x[5]+'"><input type="checkbox" id="n'+x[0]+'" data-no="'+x[0]+'"><span class="no">'+x[0]+'</span><span class="dt">'+DAY[d.getDay()]+" "+d.getDate()+" "+MON[d.getMonth()]+'</span><span class="tt">'+esc(x[4])+(x[5]?'<span class="sp">Repeats yearly</span>':"")+'<small>'+esc(D.secs[x[3]])+'</small></span></li>';
+    });
+    html+="</ul></details>";
+  }
+  list.innerHTML=html;
+  function count(){
+    var t=0;list.querySelectorAll("input").forEach(function(b){if(b.checked)t++});
+    meta.textContent=t+" of 610 topics marked done";
+  }
+  list.querySelectorAll("input").forEach(function(b){
+    var no=b.getAttribute("data-no");
+    if(done[no])b.checked=true;
+    b.addEventListener("change",function(){
+      if(b.checked)done[no]=1;else delete done[no];
+      try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}
+      count();
+    });
+  });
+  function filter(){
+    var s=q.value.trim().toLowerCase(),yv=+ys.value,sv=+ss.value,spv=sp.checked,active=!!s||yv>0||sv>=0||spv,shown=0;
+    list.querySelectorAll("li").forEach(function(li){
+      var x=D.items[+li.getAttribute("data-n")-1];
+      var ok=(!s||(x[4]+" "+D.secs[x[3]]).toLowerCase().indexOf(s)>-1)&&(!yv||x[2]===yv)&&(sv<0||x[3]===sv)&&(!spv||x[5]===1);
+      li.style.display=ok?"":"none";if(ok)shown++;
+    });
+    list.querySelectorAll("details.yr").forEach(function(d){
+      var any=false;
+      d.querySelectorAll("ul.ls").forEach(function(u){
+        var vis=false;u.querySelectorAll("li").forEach(function(li){if(li.style.display!=="none")vis=true});
+        u.style.display=vis?"":"none";u.previousElementSibling.style.display=vis?"":"none";if(vis)any=true;
+      });
+      d.style.display=any?"":"none";
+      if(active)d.open=any;
+    });
+    count();
+    if(active)meta.textContent=shown+" topics shown. "+meta.textContent;
+  }
+  [q,ys,ss,sp].forEach(function(e){e.addEventListener("input",filter);e.addEventListener("change",filter)});
+  document.getElementById("lib-copy").addEventListener("click",function(){
+    var btn=this,out=D.items.map(function(x){var d=parts(x[1]);return x[0]+". "+DAY[d.getDay()]+" "+d.getDate()+" "+MON[d.getMonth()]+" "+d.getFullYear()+" | "+D.secs[x[3]]+" | "+x[4]+(x[5]?" (repeats yearly)":"")});
+    try{navigator.clipboard.writeText(out.join("\n")).then(function(){btn.textContent="Copied"},function(){btn.textContent="Copy blocked"})}catch(e){btn.textContent="Copy blocked"}
+    setTimeout(function(){btn.textContent="Copy list as text"},2000);
+  });
+  count();
+})();
+</script>
+<script>
+(function(){
+  var KEY="finance-launch-done",s={};
+  try{s=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+  document.querySelectorAll("input.lc").forEach(function(b){
+    if(s[b.id])b.checked=true;
+    b.addEventListener("change",function(){
+      if(b.checked)s[b.id]=1;else delete s[b.id];
+      try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}
+    });
+  });
+  var el=document.getElementById("dl");
+  if(el){
+    var now=new Date(),t=new Date(now.getFullYear(),now.getMonth(),now.getDate()),L=new Date(2027,0,1);
+    var n=Math.round((L-t)/86400000);
+    el.textContent=n>0?n:0;
+    if(n<=0)el.nextSibling&&(el.parentNode.querySelector("span").textContent="days to launch: live");
+  }
+})();
+</script>
+</body>
+</html>
