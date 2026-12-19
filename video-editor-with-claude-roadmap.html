@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Editor with Claude roadmap</title>
+<style>
+:root{--bg:#f4f6f5;--card:#fff;--ink:#17222b;--mute:#58656f;--line:#d9e0e3;--accent:#0b6e6e;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#10181d;--card:#18232a;--ink:#e8eef0;--mute:#9db0b8;--line:#2b3b44;--accent:#4cc2bd}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:40px 20px 72px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:0}
+h2{font-size:24px;margin:40px 0 14px}
+p{margin:8px 0 0;color:var(--mute)}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+li>*{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;color:inherit;text-decoration:none}
+li a:hover,li a:focus-visible{border-color:var(--accent)}
+h3{margin:0;font-size:20px;color:var(--accent)}
+h2{margin-top:40px}
+main{max-width:760px}
+a{color:var(--accent);overflow-wrap:anywhere}
+ul,ol{display:block;list-style:revert;padding-left:22px}
+li{margin:8px 0}
+li>*,li a{display:inline;height:auto;background:none;border:0;padding:0;color:inherit;text-decoration:underline}
+li>b,li>code{text-decoration:none}
+li a{color:var(--accent)}
+pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <a href="index.html">&larr; All roadmaps</a>
+  <h1>Video Editor with Claude</h1>
+  <p>Notes from <a href="https://www.youtube.com/watch?v=j6AsGzC2pRk">How I Make VIRAL YouTube Shorts with Claude Code</a> by Ishan Sharma (15 min). Claims about speed, cost and quality are the creator's and are not tested here.</p>
+
+  <h2>1. What you need</h2>
+  <ul>
+    <li>A laptop, internet and the Claude desktop app with Claude Code (the video uses a $20 a month plan).</li>
+    <li><b>FFmpeg</b>: cuts and edits the video.</li>
+    <li><b>yt-dlp</b>: downloads reference videos.</li>
+    <li><b>Whisper</b>: turns speech into text, for understanding footage and making captions.</li>
+    <li><b>HyperFrames</b> or <b>Remotion</b>: animation.</li>
+    <li>Optional: <b>ElevenLabs</b> for voiceover (the creator pays for it) and <b>HeyGen</b> for an on-screen avatar.</li>
+  </ul>
+  <p>You can ask Claude Code to install the four tools for you.</p>
+
+  <h2>2. Set up once</h2>
+  <ol>
+    <li>Make three folders: <code>raw-footage/</code>, <code>references/</code>, <code>output/</code>.</li>
+    <li>Collect reels and videos whose style you like. Ask Claude to study the captions, colours, themes and effects frame by frame.</li>
+    <li>Ask for a few design styles, give feedback, and settle on one design system.</li>
+  </ol>
+
+  <h2>3A. Edit your own footage</h2>
+  <ol>
+    <li>Record the raw video (and screen recording, if any) into <code>raw-footage/</code>.</li>
+    <li>Say what you want: music, sound effects, captions, big titles, effects, and where you and the screen recording sit.</li>
+    <li>Review the draft in <code>output/</code>, give feedback, repeat.</li>
+  </ol>
+  <pre>Edit the video in raw-footage/ into a 9:16 reel.
+Follow the design system based on references/.
+Add captions, big titles, sound effects and quiet background music.
+Put me in the lower part and the screen recording in the main area.
+Save the draft to output/ and tell me what you did.</pre>
+
+  <h2>3B. Animated video without filming</h2>
+  <ol>
+    <li>Pick a topic and list the points the story must cover.</li>
+    <li>Give Claude a style skill (below) and one reference video.</li>
+    <li>Claude writes the script, makes the voiceover, collects logos and images, then animates and captions it.</li>
+    <li>Check the facts and the draft, then ask for changes.</li>
+  </ol>
+  <pre>Write a storytelling script about [topic], covering [points].
+Make a [length] documentary-style video at 150 words per minute.
+Use my ElevenLabs voice [name] for the voiceover.
+Use this style skill: [repo link], in the [style] style.
+I like the editing and visuals of this video: [reference link].</pre>
+
+  <h2>4. Style skills and repos</h2>
+  <ul>
+<li><a href="https://github.com/lemomo-ai/lemo-opuscar">lemomo-ai/lemo-opuscar</a>: many film styles (the video says over 66), including stick figure and blueprint.</li>
+<li><a href="https://github.com/alexgreensh/anidoodle">alexgreensh/anidoodle</a>: hand-drawn styles such as marker comic, cut paper, collage and charcoal.</li>
+<li><a href="https://github.com/alchaincyf/huashu-art-motion">alchaincyf/huashu-art-motion</a>: character-based storytelling animation.</li>
+<li><a href="https://github.com/alisa0808/vox-director">alisa0808/vox-director</a>: Vox-style paper cut-out documentaries.</li>
+<li><a href="https://github.com/latent-spaces/brag">latent-spaces/brag</a>: a 20-second product launch video.</li>
+<li><a href="https://github.com/3b1b/manim">3b1b/manim</a>: maths animations.</li>
+    <li><a href="https://drive.google.com/drive/folders/1yQGjPJYCUqKh_9SYBAgmNMYtHyyzX2Ws?usp=sharing">The creator's storytelling animation skills (Google Drive)</a></li>
+  </ul>
+
+  <h2>5. How to get better results</h2>
+  <ol>
+    <li><b>Basic:</b> raw footage and "edit this". Plain but usable.</li>
+    <li><b>Better:</b> add reference videos to copy the style from.</li>
+    <li><b>Best:</b> add style skills so Claude learns motion graphics, then apply that to your own videos.</li>
+  </ol>
+  <p>The full pipeline in the video: you write the script, ElevenLabs does the voice, HeyGen the avatar, Claude edits.</p>
+  <p>Creator's timings: about 10 minutes for a reel edit, 1 to 1.5 hours for a YouTube video or a set of reels.</p>
+
+  <h2>Check before publishing</h2>
+  <p>These are not from the video.</p>
+  <ul>
+    <li>Read a third-party repo or skill before letting Claude run it, and check its licence.</li>
+    <li>Borrow a style, but don't copy someone's video, music or footage. Downloading videos can break a site's terms.</li>
+    <li>Get permission for faces, voices and logos, and label AI voices or avatars where the platform asks.</li>
+  </ul>
+</main>
+</body>
+</html>
