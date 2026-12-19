@@ -14,7 +14,7 @@ h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:0}
 h2{font-size:24px;margin:40px 0 14px}
 p{margin:8px 0 0;color:var(--mute)}
 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
-li a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;color:inherit;text-decoration:none}
+li>*{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;color:inherit;text-decoration:none}
 li a:hover,li a:focus-visible{border-color:var(--accent)}
 h3{margin:0;font-size:20px;color:var(--accent)}
 </style>
@@ -33,6 +33,21 @@ h3{margin:0;font-size:20px;color:var(--accent)}
         <h3>My Finance Freedom</h3>
         <p>Launch plan and roadmap for a finance and investing channel on YouTube and Instagram, 2027 to 2031.</p>
       </a></li>
+    </ul>
+  </section>
+
+  <!-- No roadmap page yet: a <div> card. Once the page exists, change it to <a href="..."> and move it into a concept. -->
+  <section>
+    <h2>Coming soon</h2>
+    <ul>
+      <li><div><h3>Interview Prep</h3></div></li>
+      <li><div><h3>Paper Trading with Algo</h3></div></li>
+      <li><div><h3>Personal Finance Planner</h3></div></li>
+      <li><div>
+        <h3>Sales CRM with WhatsApp Automation</h3>
+        <p>Dental, Doctor, Appointment, Salon, Banquet, Travel, Real Estate and others.</p>
+      </div></li>
+      <li><div><h3>Video Editor with Claude</h3></div></li>
     </ul>
   </section>
 </main>
