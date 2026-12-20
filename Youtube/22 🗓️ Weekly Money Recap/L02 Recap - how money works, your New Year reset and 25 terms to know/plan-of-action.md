@@ -1,0 +1,20 @@
+# Plan of action: Recap: how money works, your New Year reset and 25 terms to know
+
+Long video L2 | Publish: Fri 8 Jan 2027 | Recaps shorts 1, 2, 3
+
+- [ ] Research the topic and check facts (by Fri 1 Jan 2027)
+- [ ] Write the script in script.md (by Sat 2 Jan 2027)
+- [ ] Record; save the cut as iterations/v1 (by Sun 3 Jan 2027)
+- [ ] Review and re-edit; save each new cut as v2, v3 (by Tue 5 Jan 2027)
+- [ ] Add captions, cover or thumbnail, end card with myfinancefreedom.com/guide
+- [ ] Add the line: educational, not investment advice
+- [ ] Schedule on YouTube and Instagram (by Thu 7 Jan 2027)
+- [ ] Publish on Fri 8 Jan 2027
+- [ ] Pin the guide link comment and reply to comments
+- [ ] Check click-through, view duration, saves and subscribers after 7 days
+
+## Iteration log
+
+| Version | Date | What changed |
+|---|---|---|
+| v1 | | |

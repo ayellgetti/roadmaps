@@ -1,0 +1,20 @@
+# Plan of action: Why Most Option Traders Lose Money
+
+Short #455 | Publish: Sat 21 Sep 2030 | Section: Derivatives: Options
+
+- [ ] Research the topic and check facts (by Sat 14 Sep 2030)
+- [ ] Write the script in script.md (by Sun 15 Sep 2030)
+- [ ] Record; save the cut as iterations/v1 (by Mon 16 Sep 2030)
+- [ ] Review and re-edit; save each new cut as v2, v3 (by Wed 18 Sep 2030)
+- [ ] Add captions, cover or thumbnail, end card with myfinancefreedom.com/guide
+- [ ] Add the line: educational, not investment advice
+- [ ] Schedule on YouTube Shorts and Instagram Reels (by Fri 20 Sep 2030)
+- [ ] Publish on Sat 21 Sep 2030
+- [ ] Pin the guide link comment and reply to comments
+- [ ] Check click-through, view duration, saves and subscribers after 7 days
+
+## Iteration log
+
+| Version | Date | What changed |
+|---|---|---|
+| v1 | | |

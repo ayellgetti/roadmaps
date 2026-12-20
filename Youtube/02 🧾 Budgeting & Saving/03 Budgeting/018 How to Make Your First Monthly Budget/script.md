@@ -1,0 +1,15 @@
+# How to Make Your First Monthly Budget
+
+Short #18 | Publish: Sat 20 Feb 2027 | Section: Budgeting
+
+## Hook (0-3 s)
+
+## Main points (3-50 s)
+
+## Takeaway and call to action (last 10 s)
+
+Free guide: myfinancefreedom.com/guide
+
+## Caption for YouTube
+
+## Caption for Instagram

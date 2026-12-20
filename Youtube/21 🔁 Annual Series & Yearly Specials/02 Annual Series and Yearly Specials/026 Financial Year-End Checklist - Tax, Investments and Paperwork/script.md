@@ -1,0 +1,15 @@
+# Financial Year-End Checklist: Tax, Investments and Paperwork
+
+Short #26 | Publish: Tue 16 Mar 2027 | Section: Annual Series and Yearly Specials | Repeats yearly
+
+## Hook (0-3 s)
+
+## Main points (3-50 s)
+
+## Takeaway and call to action (last 10 s)
+
+Free guide: myfinancefreedom.com/guide
+
+## Caption for YouTube
+
+## Caption for Instagram

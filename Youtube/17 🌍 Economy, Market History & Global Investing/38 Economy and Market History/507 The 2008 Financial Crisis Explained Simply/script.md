@@ -1,0 +1,15 @@
+# The 2008 Financial Crisis Explained Simply
+
+Short #507 | Publish: Sun 23 Feb 2031 | Section: Economy and Market History
+
+## Hook (0-3 s)
+
+## Main points (3-50 s)
+
+## Takeaway and call to action (last 10 s)
+
+Free guide: myfinancefreedom.com/guide
+
+## Caption for YouTube
+
+## Caption for Instagram
