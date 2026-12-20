@@ -13,3 +13,9 @@ Free guide: myfinancefreedom.com/guide
 ## Caption for YouTube
 
 ## Caption for Instagram
+
+## Try it in the playground
+
+## Next episode teaser
+
+#072 The 70-20-10 Rule - Budgeting on a Lower Income

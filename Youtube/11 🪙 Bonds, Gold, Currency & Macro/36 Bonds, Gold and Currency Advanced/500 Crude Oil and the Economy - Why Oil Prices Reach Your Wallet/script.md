@@ -13,3 +13,9 @@ Free guide: myfinancefreedom.com/guide
 ## Caption for YouTube
 
 ## Caption for Instagram
+
+## Try it in the playground
+
+## Next episode teaser
+
+#501 Macroeconomics for Investors - GDP, Inflation and Interest Rates

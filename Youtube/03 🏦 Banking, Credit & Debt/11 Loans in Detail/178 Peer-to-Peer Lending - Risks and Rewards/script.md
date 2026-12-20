@@ -13,3 +13,9 @@ Free guide: myfinancefreedom.com/guide
 ## Caption for YouTube
 
 ## Caption for Instagram
+
+## Try it in the playground
+
+## Next episode teaser
+
+#179 How to Close a Loan Properly - Documents and NOC

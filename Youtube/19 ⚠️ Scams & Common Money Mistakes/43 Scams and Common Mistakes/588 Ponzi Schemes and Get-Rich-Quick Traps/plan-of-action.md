@@ -13,6 +13,14 @@ Short #588 | Publish: Fri 24 Oct 2031 | Section: Scams and Common Mistakes
 - [ ] Pin the guide link comment and reply to comments
 - [ ] Check click-through, view duration, saves and subscribers after 7 days
 
+## Learning journey
+
+- [ ] LEARN: one concept, a real-world example, teaser for the next episode (script.md)
+- [ ] PLAY: design, build and test the simulator, link it from the video (playground.md)
+- [ ] APPLY: write the small real-world challenge, optional for the user (experiment.md)
+- [ ] EXECUTE: walkthrough and optional 1:1 support notes (experiment.md)
+- [ ] GROW: completion unlocks the next episode, progress and achievement set
+
 ## Iteration log
 
 | Version | Date | What changed |

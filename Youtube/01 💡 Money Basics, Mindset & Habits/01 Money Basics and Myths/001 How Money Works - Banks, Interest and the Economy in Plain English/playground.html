@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Episode 1 playground: where does your money go?</title>
+<style>
+:root{color-scheme:light dark}
+body{font:17px/1.5 system-ui,sans-serif;max-width:560px;margin:0 auto;padding:20px}
+label{display:block;margin-top:14px}
+input{width:100%;accent-color:#0b6e6e}
+dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;border:1px solid #888;border-radius:10px;padding:14px}
+dd{margin:0;font-weight:700;text-align:right}
+#verdict,#done{border-left:4px solid #b4440f;padding:6px 12px}
+</style>
+</head>
+<body>
+<h1>Where does your money go?</h1>
+<p>Move the sliders. No real money involved. Numbers are examples, not current rates.</p>
+<div id="inputs"></div>
+<dl aria-live="polite">
+  <dt>You earn</dt><dd id="earn"></dd>
+  <dt>Borrower pays the bank</dt><dd id="paid"></dd>
+  <dt>Bank keeps (before costs and bad loans)</dt><dd id="keeps"></dd>
+  <dt>Your balance</dt><dd id="balance"></dd>
+  <dt>It buys what this buys today</dt><dd id="real"></dd>
+</dl>
+<p id="verdict" aria-live="polite"></p>
+<p><b>Challenge:</b> make your balance grow but buy less than you put in.</p>
+<p id="done" role="status" hidden><b>Episode 1 complete.</b> Next: the New Year money reset. What should your money do for you this year?</p>
+<p><small>Simple interest. Educational, not investment advice.</small></p>
+<script>
+const FIELDS = [ // id, label, min, max, step, default
+  ["deposit", "Your deposit (₹)", 100, 100000, 100, 1000],
+  ["rate", "Interest paid to you (% a year)", 0, 10, 0.5, 3],
+  ["loan", "Interest charged to borrower (% a year)", 0, 30, 0.5, 10],
+  ["lent", "Share of your deposit lent out (%)", 0, 90, 5, 80],
+  ["inflation", "Price rise, inflation (% a year)", 0, 15, 0.5, 2],
+  ["years", "Years", 1, 20, 1, 1],
+];
+function calc(v) {
+  const earn = v.deposit * v.rate / 100 * v.years;
+  const paid = v.deposit * v.lent / 100 * v.loan / 100 * v.years;
+  const balance = v.deposit + earn;
+  return { earn, paid, keeps: paid - earn, balance, real: balance / (1 + v.inflation / 100) ** v.years };
+}
+const rupees = n => (n < 0 ? "−₹" : "₹") + Math.round(Math.abs(n)).toLocaleString("en-IN");
+const $ = id => document.getElementById(id);
+
+for (const [id, label, min, max, step, value] of FIELDS) {
+  $("inputs").insertAdjacentHTML("beforeend",
+    `<label for="${id}">${label}: <b id="${id}-v"></b></label><input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${value}">`);
+}
+function update() {
+  const v = {};
+  for (const [id] of FIELDS) { v[id] = +$(id).value; $(id + "-v").textContent = v[id].toLocaleString("en-IN"); }
+  const r = calc(v);
+  for (const k in r) $(k).textContent = rupees(r[k]);
+  const losing = r.real < v.deposit - 0.005;
+  $("verdict").textContent = (losing ? "Your money buys less than when you started." : "Your money keeps up with prices or beats them.")
+    + (r.keeps < 0 ? " The bank is paying you more than it collects, so it loses money." : "");
+  if (losing && v.rate > 0) $("done").hidden = false;
+}
+$("inputs").addEventListener("input", update);
+update();
+
+// self-check: the numbers used in the script
+const t = calc({ deposit: 1000, rate: 3, loan: 10, lent: 80, inflation: 6, years: 1 });
+console.assert(t.earn === 30 && t.paid === 80 && t.keeps === 50 && Math.round(t.real) === 972, "calc check failed", t);
+</script>
+</body>
+</html>

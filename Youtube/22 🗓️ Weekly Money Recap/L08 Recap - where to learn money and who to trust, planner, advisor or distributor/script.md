@@ -11,3 +11,9 @@ Long video L8 | Publish: Fri 19 Feb 2027 | Recaps shorts 16, 17
 ## Takeaways and call to action
 
 ## Chapter timestamps
+
+## Try it in the playground
+
+## Next episode teaser
+
+

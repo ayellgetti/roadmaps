@@ -30,3 +30,8 @@ A short every third day, a Friday recap with takeaways, and the free guide on th
 
 Subscribe and follow, open the guide, and say what the first topic is on Monday.
 
+## Try it in the playground
+
+## Next episode teaser
+
+
